@@ -1,13 +1,13 @@
 "use strict";
 const T = {
- en:{projects:"Projects",investnav:"Invest in AP",future:"Future plans",allsec:"All sectors",alld:"All districts",search:"Search projects",open:"See full details",close:"Close",found:"projects",tapd:"Tap a district to zoom in. Tap a dot to see the project.",reset:"Whole state",futureh:"What is planned next",futuresub:"Announced or approved. Construction has not been confirmed for these.",about:"About",switch:"తెలుగు",hero:"Andhra Pradesh, project by project.",sub:"What was proposed, what has started, and what is running. Every figure has a source.",
+ en:{mine:"My district",upd:"Updates",report:"Report a mistake",projects:"Projects",investnav:"Invest in AP",future:"Future plans",allsec:"All sectors",alld:"All districts",search:"Search projects",open:"See full details",close:"Close",found:"projects",tapd:"Tap a district to zoom in. Tap a dot to see the project.",reset:"Whole state",futureh:"What is planned next",futuresub:"Announced or approved. Construction has not been confirmed for these.",about:"About",switch:"తెలుగు",hero:"Andhra Pradesh, project by project.",sub:"What was proposed, what has started, and what is running. Every figure has a source.",
   lakh:"lakh crore rupees",asof:"Government figures as of November 2026. We found no official total for projects already operating.",source:"Source",
   map:"On the map",all:"All",tracked:"Tracked projects",sample:"A selection of major projects, not every project in the state.",
   announced:"Announced",approved:"Approved",grounded:"Grounded",building:"Building",operating:"Operating",
   district:"District",company:"Company",sector:"Sector",invest:"Investment",jobs:"Jobs",none:"Not collected yet",timeline:"Timeline",sources:"Sources",checked:"Last updated",note:"Worth knowing",back:"← All projects",empty:"No projects at this stage yet.",error:"Could not load the data. Is server.py running?",missing:"Page not found.",
   disclaimer:"Independent project. Not affiliated with the Telugu Desam Party, the Government of Andhra Pradesh or any company listed.",mapnote:"District boundaries: udit-001/india-maps-data (26-district layout; newer districts are not shown).",
   abouth:"How this tracker works",about1:"Announced: a company or government has stated a plan. Approved: a board or government body has cleared it. Grounded: groundbreaking or foundation stone. Building: a source reports construction. Operating: it is in use.",about2:"We do not estimate completion percentages. Dates for future milestones are targets and can change."},
- te:{projects:"ప్రాజెక్టులు",investnav:"పెట్టుబడి",future:"భవిష్యత్ ప్రణాళికలు",allsec:"అన్ని రంగాలు",alld:"అన్ని జిల్లాలు",search:"ప్రాజెక్టులు వెతకండి",open:"పూర్తి వివరాలు",close:"మూసివేయి",found:"ప్రాజెక్టులు",tapd:"జిల్లాను తాకితే దగ్గరగా కనిపిస్తుంది. చుక్కను తాకితే ప్రాజెక్టు వివరాలు.",reset:"రాష్ట్రం మొత్తం",futureh:"తర్వాత ఏం రాబోతోంది",futuresub:"ప్రకటించినవి లేదా ఆమోదించినవి. వీటి నిర్మాణం ధృవీకరించలేదు.",about:"గురించి",switch:"English",hero:"ఆంధ్రప్రదేశ్ — ప్రాజెక్టుల వారీగా.",sub:"ఏది ప్రతిపాదించారు, ఏది ప్రారంభమైంది, ఏది పనిచేస్తోంది. ప్రతి అంకెకు మూలం ఉంది.",
+ te:{mine:"నా జిల్లా",upd:"నవీకరణలు",report:"తప్పు తెలియజేయండి",projects:"ప్రాజెక్టులు",investnav:"పెట్టుబడి",future:"భవిష్యత్ ప్రణాళికలు",allsec:"అన్ని రంగాలు",alld:"అన్ని జిల్లాలు",search:"ప్రాజెక్టులు వెతకండి",open:"పూర్తి వివరాలు",close:"మూసివేయి",found:"ప్రాజెక్టులు",tapd:"జిల్లాను తాకితే దగ్గరగా కనిపిస్తుంది. చుక్కను తాకితే ప్రాజెక్టు వివరాలు.",reset:"రాష్ట్రం మొత్తం",futureh:"తర్వాత ఏం రాబోతోంది",futuresub:"ప్రకటించినవి లేదా ఆమోదించినవి. వీటి నిర్మాణం ధృవీకరించలేదు.",about:"గురించి",switch:"English",hero:"ఆంధ్రప్రదేశ్ — ప్రాజెక్టుల వారీగా.",sub:"ఏది ప్రతిపాదించారు, ఏది ప్రారంభమైంది, ఏది పనిచేస్తోంది. ప్రతి అంకెకు మూలం ఉంది.",
   lakh:"లక్షల కోట్ల రూపాయలు",asof:"2026 నవంబర్ నాటి ప్రభుత్వ గణాంకాలు. ఇప్పటికే పనిచేస్తున్న ప్రాజెక్టుల అధికారిక మొత్తం మాకు దొరకలేదు.",source:"మూలం",
   map:"పటంలో",all:"అన్నీ",tracked:"పరిశీలిస్తున్న ప్రాజెక్టులు",sample:"ప్రధాన ప్రాజెక్టుల ఎంపిక; రాష్ట్రంలోని ప్రతి ప్రాజెక్టు కాదు.",
   announced:"ప్రకటించారు",approved:"ఆమోదం",grounded:"శంకుస్థాపన",building:"నిర్మాణంలో",operating:"పనిచేస్తోంది",
@@ -177,7 +177,7 @@ function render(scroll){
   if(page==="project") html=detail(id);
   else if(page==="projects") html=cards();
   else if(page==="future") html=future();
-  else if(page==="invest") html=invest();
+  else if(ROUTES[page]) html=ROUTES[page]();
   else if(page==="about") html=`<section><div class="wrap"><h2>${t("abouth")}</h2><p>${t("about1")}</p><p class="lead">${t("about2")}</p></div></section>`;
   else html=home();
   app.innerHTML=`<div class="${scroll?"view":""}">${html}</div>`;
@@ -215,6 +215,8 @@ let resize=0;addEventListener("resize",()=>{clearTimeout(resize);resize=setTimeo
 addEventListener("hashchange",()=>render(true));
 render(false);
 const get=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
-Promise.all([get("/api/summary"),get("/api/projects"),get("map.json")])
- .then(([summary,projects,map])=>{db={summary,projects,map};render(true)})
+// local server has /api; a static host reads the data file directly
+const data=()=>Promise.all([get("/api/summary"),get("/api/projects")]).catch(()=>get("../data/projects.json").then(d=>[d.summary,d.projects]));
+Promise.all([data(),get("map.json")])
+ .then(([[summary,projects],map])=>{db={summary,projects,map};render(true)})
  .catch(()=>{app.innerHTML=`<section><div class="wrap"><p>${t("error")}</p></div></section>`});
