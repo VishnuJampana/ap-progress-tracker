@@ -1,0 +1,2712 @@
+{
+  "summary": {
+    "asOf": "2026-11",
+    "figures": [
+      {
+        "label": {
+          "en": "Proposed",
+          "te": "ప్రతిపాదనలు"
+        },
+        "value": "22.6",
+        "projects": 714,
+        "unit": {
+          "en": "proposals",
+          "te": "ప్రతిపాదనలు"
+        }
+      },
+      {
+        "label": {
+          "en": "Converted to projects",
+          "te": "ప్రాజెక్టులుగా మారినవి"
+        },
+        "value": "17.1",
+        "projects": 526,
+        "unit": {
+          "en": "projects",
+          "te": "ప్రాజెక్టులు"
+        }
+      },
+      {
+        "label": {
+          "en": "Grounded",
+          "te": "పనులు ప్రారంభమైనవి"
+        },
+        "value": "7.3",
+        "projects": 303,
+        "unit": {
+          "en": "projects",
+          "te": "ప్రాజెక్టులు"
+        }
+      }
+    ],
+    "source": {
+      "title": "ThePrint (PTI): state government's November 2026 project status report",
+      "url": "https://theprint.in/india/andhra-converts-526-of-714-investment-proposals-into-projects-worth-rs-17-1-lakh-crore/3099438/",
+      "date": "2026-11-15"
+    }
+  },
+  "projects": [
+    {
+      "id": "bhogapuram-airport",
+      "name": {
+        "en": "Bhogapuram International Airport",
+        "te": "భోగాపురం అంతర్జాతీయ విమానాశ్రయం"
+      },
+      "company": "GMR",
+      "sector": {
+        "en": "Transport",
+        "te": "రవాణా"
+      },
+      "district": {
+        "en": "Vizianagaram",
+        "te": "విజయనగరం"
+      },
+      "lat": 18.03,
+      "lon": 83.5,
+      "stage": "operating",
+      "investment": {
+        "en": "₹4,725 crore",
+        "te": "₹4,725 కోట్లు"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "New international airport near Visakhapatnam. It took over scheduled passenger flights from the old airport.",
+        "te": "విశాఖపట్నం సమీపంలో కొత్త అంతర్జాతీయ విమానాశ్రయం. పాత విమానాశ్రయం నుంచి ప్రయాణికుల విమాన సర్వీసులు ఇక్కడికి మారాయి."
+      },
+      "timeline": [
+        {
+          "date": "2026-01-04",
+          "text": {
+            "en": "First validation flight",
+            "te": "తొలి ధృవీకరణ విమానం"
+          }
+        },
+        {
+          "date": "2026-08-01",
+          "text": {
+            "en": "Inaugurated",
+            "te": "ప్రారంభోత్సవం"
+          }
+        },
+        {
+          "date": "2026-08-17",
+          "text": {
+            "en": "Commercial flights began",
+            "te": "వాణిజ్య విమాన సర్వీసులు ప్రారంభం"
+          }
+        }
+      ],
+      "note": null,
+      "sources": [
+        {
+          "title": "GKToday: scheduled commercial operations",
+          "url": "https://www.gktoday.in/bhogapuram-airport-begins-scheduled-commercial-operations/",
+          "date": "2026-08"
+        },
+        {
+          "title": "Swarajya: project cost",
+          "url": "https://swarajyamag.com/news-brief/bhogapuram-airport-set-to-launch-commercial-operations-on-8th-july-with-590-million-investment-from-gmr-group",
+          "date": "2026-07-10"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "polavaram",
+      "name": {
+        "en": "Polavaram Irrigation Project",
+        "te": "పోలవరం సాగునీటి ప్రాజెక్టు"
+      },
+      "company": "Government of India / Andhra Pradesh",
+      "sector": {
+        "en": "Irrigation",
+        "te": "సాగునీరు"
+      },
+      "district": {
+        "en": "Eluru",
+        "te": "ఏలూరు"
+      },
+      "lat": 17.26,
+      "lon": 81.66,
+      "stage": "building",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Multipurpose dam on the Godavari river.",
+        "te": "గోదావరి నదిపై బహుళార్థ సాధక ఆనకట్ట."
+      },
+      "timeline": [
+        {
+          "date": "2026-04-02",
+          "text": {
+            "en": "Gap-II diaphragm wall completed",
+            "te": "గ్యాప్-2 డయాఫ్రమ్ వాల్ పూర్తి"
+          }
+        },
+        {
+          "date": "2026-12",
+          "text": {
+            "en": "Officials report 90.3% of Phase 1 civil works done",
+            "te": "మొదటి దశ సివిల్ పనులు 90.3% పూర్తయినట్లు అధికారుల నివేదిక"
+          }
+        },
+        {
+          "date": "2027-05",
+          "text": {
+            "en": "Target completion (minister's statement)",
+            "te": "పూర్తి లక్ష్యం (మంత్రి ప్రకటన)"
+          }
+        }
+      ],
+      "note": {
+        "en": "The target date has moved over time: 2026 was announced earlier; recent statements say April or May 2027.",
+        "te": "లక్ష్య తేదీ మారింది: మొదట 2026 అని ప్రకటించారు; ఇటీవల 2027 ఏప్రిల్ లేదా మే అంటున్నారు."
+      },
+      "sources": [
+        {
+          "title": "NewKerala: April 2027 deadline, 90.3% civil works",
+          "url": "https://www.newkerala.com/news/a/chandrababu-naidu-asks-officials-complete-polavaram-project-april-814.htm",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "The South First: May 2027 target",
+          "url": "https://thesouthfirst.com/andhrapradesh/polavaram-project-to-be-ready-by-may-2027-modi-to-inaugurate-it-in-june-minister-ramanaidu/",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Deccan Chronicle: diaphragm wall",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/60-of-polavaram-ecrf-dam-work-completed-centre-2017234",
+          "date": ""
+        },
+        {
+          "title": "ThePrint: earlier 2026 target",
+          "url": "https://theprint.in/india/target-set-to-complete-polavaram-project-by-2026-andhra-cm/2405663",
+          "date": "2024-12-16"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "amaravati",
+      "name": {
+        "en": "Amaravati Capital City",
+        "te": "అమరావతి రాజధాని నగరం"
+      },
+      "company": "APCRDA",
+      "sector": {
+        "en": "Capital city",
+        "te": "రాజధాని నగరం"
+      },
+      "district": {
+        "en": "Guntur",
+        "te": "గుంటూరు"
+      },
+      "lat": 16.51,
+      "lon": 80.52,
+      "stage": "building",
+      "investment": {
+        "en": "₹50,999 crore (95 works under review)",
+        "te": "₹50,999 కోట్లు (సమీక్షలో ఉన్న 95 పనులు)"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "Construction of the state capital: government buildings, housing, roads and drainage.",
+        "te": "రాష్ట్ర రాజధాని నిర్మాణం: ప్రభుత్వ భవనాలు, గృహాలు, రోడ్లు, డ్రైనేజీ."
+      },
+      "timeline": [
+        {
+          "date": "2026-04",
+          "text": {
+            "en": "Officials report ₹57,821 crore of works in progress",
+            "te": "₹57,821 కోట్ల పనులు జరుగుతున్నాయని అధికారులు"
+          }
+        },
+        {
+          "date": "2026-07-28",
+          "text": {
+            "en": "Chief Minister reviews 95 works",
+            "te": "ముఖ్యమంత్రి 95 పనుల సమీక్ష"
+          }
+        }
+      ],
+      "note": {
+        "en": "Work largely stalled between 2019 and 2024. The opposition has criticised costs; the government rejects this. No single overall completion percentage is shown because we found none published.",
+        "te": "2019–2024 మధ్య పనులు చాలావరకు నిలిచిపోయాయి. వ్యయంపై ప్రతిపక్షం విమర్శించింది; ప్రభుత్వం ఖండించింది. మొత్తం పూర్తి శాతం ప్రచురితం కానందున చూపలేదు."
+      },
+      "sources": [
+        {
+          "title": "Deccan Chronicle: review of 95 works",
+          "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/capital-works-must-gather-pace-says-cm-1974749",
+          "date": "2026-07-28"
+        },
+        {
+          "title": "AIR News: works in progress",
+          "url": "https://www.newsonair.gov.in/andhra-pradesh-cm-holds-high-level-review-of-ongoing-capital-city-construction-works-at-his-camp-office-in-amaravati",
+          "date": "2026-04-04"
+        },
+        {
+          "title": "Telangana Today: government rejects cost claims",
+          "url": "https://telanganatoday.com/amaravati-works-in-full-swing-nara-lokesh",
+          "date": "2026-06-14"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "google-ai-hub",
+      "name": {
+        "en": "Google AI Hub",
+        "te": "గూగుల్ AI హబ్"
+      },
+      "company": "Google, AdaniConneX, Airtel Nxtra",
+      "sector": {
+        "en": "IT and data",
+        "te": "ఐటీ, డేటా"
+      },
+      "district": {
+        "en": "Visakhapatnam",
+        "te": "విశాఖపట్నం"
+      },
+      "lat": 17.87,
+      "lon": 83.33,
+      "stage": "building",
+      "investment": {
+        "en": "$15 billion (2026–2030)",
+        "te": "$15 బిలియన్ (2026–2030)"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "Gigawatt-scale AI data centre hub with three campuses.",
+        "te": "మూడు క్యాంపస్‌లతో గిగావాట్ స్థాయి AI డేటా సెంటర్ హబ్."
+      },
+      "timeline": [
+        {
+          "date": "2025-10",
+          "text": {
+            "en": "Announced",
+            "te": "ప్రకటన"
+          }
+        },
+        {
+          "date": "2026-04-28",
+          "text": {
+            "en": "Groundbreaking; construction began",
+            "te": "భూమిపూజ; నిర్మాణం ప్రారంభం"
+          }
+        }
+      ],
+      "note": null,
+      "sources": [
+        {
+          "title": "Google India blog",
+          "url": "https://blog.google/intl/en-in/google-ai-hub-scaling-indias-ai-infrastructure-and-community-impact/",
+          "date": "2026-04"
+        },
+        {
+          "title": "Construction Review: status",
+          "url": "https://constructionreviewonline.com/google-partners-with-adani-group-and-airtel-in-the-development-of-15-billion-visakhapatnam-ai-data-centre-indias-biggest-data-centre-campus/",
+          "date": "2026-04"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "lg-sri-city",
+      "name": {
+        "en": "LG Electronics Plant",
+        "te": "LG ఎలక్ట్రానిక్స్ ప్లాంట్"
+      },
+      "company": "LG Electronics India",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "Tirupati",
+        "te": "తిరుపతి"
+      },
+      "lat": 13.55,
+      "lon": 80.0,
+      "stage": "building",
+      "investment": {
+        "en": "₹5,000 crore",
+        "te": "₹5,000 కోట్లు"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "Home appliance factory in Sri City, starting with air conditioners.",
+        "te": "శ్రీ సిటీలో గృహోపకరణాల కర్మాగారం; ముందుగా ఎయిర్ కండిషనర్లు."
+      },
+      "timeline": [
+        {
+          "date": "2025-05-08",
+          "text": {
+            "en": "Construction began",
+            "te": "నిర్మాణం ప్రారంభం"
+          }
+        },
+        {
+          "date": "2026-11",
+          "text": {
+            "en": "Company said first line would open around late November to early December",
+            "te": "తొలి ఉత్పత్తి లైన్ నవంబర్ చివర–డిసెంబర్ ఆరంభంలో తెరుస్తామని కంపెనీ తెలిపింది"
+          }
+        },
+        {
+          "date": "2029",
+          "text": {
+            "en": "Planned full expansion",
+            "te": "పూర్తి విస్తరణ లక్ష్యం"
+          }
+        }
+      ],
+      "note": {
+        "en": "Move to Operating once a source confirms production has started.",
+        "te": "ఉత్పత్తి ప్రారంభమైనట్లు ధృవీకరణ వచ్చాక ‘పనిచేస్తోంది’కి మార్చాలి."
+      },
+      "sources": [
+        {
+          "title": "LG newsroom",
+          "url": "https://www.lg.com/global/newsroom/news/corporate/lg-electronics-india-limited-begins-construction-of-its-third-manufacturing-plant-in-india/",
+          "date": "2025-05-08"
+        },
+        {
+          "title": "Business Today: first production line",
+          "url": "https://www.businesstoday.in/technology/news/story/lgs-next-big-india-bet-new-factory-and-automotive-electronics-business-566211-2026-11-06",
+          "date": "2026-11-06"
+        },
+        {
+          "title": "Outlook Business: cost",
+          "url": "https://www.outlookbusiness.com/corporate/lg-electronics-ebgins-construction-on-rs-5000-cr-mfg-unit-in-andhra-pradesh",
+          "date": "2025-05"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "am-green-kakinada",
+      "name": {
+        "en": "AM Green Ammonia Complex",
+        "te": "AM గ్రీన్ అమ్మోనియా కాంప్లెక్స్"
+      },
+      "company": "AM Green",
+      "sector": {
+        "en": "Green energy",
+        "te": "హరిత ఇంధనం"
+      },
+      "district": {
+        "en": "Kakinada",
+        "te": "కాకినాడ"
+      },
+      "lat": 16.98,
+      "lon": 82.26,
+      "stage": "building",
+      "investment": {
+        "en": "$10 billion",
+        "te": "$10 బిలియన్"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "Conversion of an existing fertiliser plant to make green ammonia; 1.5 million tonnes a year planned.",
+        "te": "ఉన్న ఎరువుల కర్మాగారాన్ని గ్రీన్ అమ్మోనియా ఉత్పత్తికి మార్చడం; ఏటా 15 లక్షల టన్నులు లక్ష్యం."
+      },
+      "timeline": [
+        {
+          "date": "2024-08",
+          "text": {
+            "en": "Final investment decision",
+            "te": "తుది పెట్టుబడి నిర్ణయం"
+          }
+        },
+        {
+          "date": "2026-01-17",
+          "text": {
+            "en": "First major equipment installed",
+            "te": "తొలి ప్రధాన పరికరం ఏర్పాటు"
+          }
+        },
+        {
+          "date": "2027",
+          "text": {
+            "en": "Target: first 0.5 million tonnes a year",
+            "te": "లక్ష్యం: ఏటా తొలి 5 లక్షల టన్నులు"
+          }
+        }
+      ],
+      "note": null,
+      "sources": [
+        {
+          "title": "ThePrint (PTI): equipment milestone",
+          "url": "https://theprint.in/economy/10-bn-green-ammonia-project-in-andhra-pradedsh-to-put-india-on-clean-energy-export-map/2828746",
+          "date": "2026-01-16"
+        },
+        {
+          "title": "S&P Global: investment decision",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/040925-interview-am-green-set-for-2027-renewable-ammonia-launch-with-binding-uniper-deal----ceo",
+          "date": "2025-04-09"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "kadapa-steel",
+      "name": {
+        "en": "JSW Rayalaseema Steel Plant",
+        "te": "JSW రాయలసీమ ఉక్కు కర్మాగారం"
+      },
+      "company": "JSW",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "YSR Kadapa",
+        "te": "వైఎస్ఆర్ కడప"
+      },
+      "lat": 14.83,
+      "lon": 78.4,
+      "stage": "building",
+      "investment": {
+        "en": "₹16,350 crore (two phases)",
+        "te": "₹16,350 కోట్లు (రెండు దశలు)"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "Steel plant at Sunnapurallapalli in Jammalamadugu mandal.",
+        "te": "జమ్మలమడుగు మండలం సున్నపురాళ్లపల్లి వద్ద ఉక్కు కర్మాగారం."
+      },
+      "timeline": [
+        {
+          "date": "2019",
+          "text": {
+            "en": "First foundation ceremony",
+            "te": "తొలి శంకుస్థాపన"
+          }
+        },
+        {
+          "date": "2023",
+          "text": {
+            "en": "Second foundation ceremony",
+            "te": "రెండవ శంకుస్థాపన"
+          }
+        },
+        {
+          "date": "2026-07-03",
+          "text": {
+            "en": "Construction launched",
+            "te": "నిర్మాణ పనులు ప్రారంభం"
+          }
+        },
+        {
+          "date": "2028-03",
+          "text": {
+            "en": "Target commercial production",
+            "te": "వాణిజ్య ఉత్పత్తి లక్ష్యం"
+          }
+        }
+      ],
+      "note": {
+        "en": "Delayed for years: two earlier ceremonies did not lead to construction.",
+        "te": "ఏళ్ల తరబడి ఆలస్యం: గత రెండు శంకుస్థాపనల తర్వాత నిర్మాణం జరగలేదు."
+      },
+      "sources": [
+        {
+          "title": "Telangana Today (PTI): construction launch",
+          "url": "https://telanganatoday.com/andhra-pradesh-cm-chandrababu-naidu-launches-kadapa-steel-plant-construction",
+          "date": "2026-07-03"
+        },
+        {
+          "title": "Angel One: project history",
+          "url": "https://www.angelone.in/news/economy/andhra-pradesh-launches-construction-of-jsw-rayalaseema-steel-plant-in-kadapa-with-36-350-crore-outlay",
+          "date": "2026-07-03"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "amns-steel",
+      "name": {
+        "en": "AM/NS India Steel Plant",
+        "te": "AM/NS ఇండియా ఉక్కు కర్మాగారం"
+      },
+      "company": "ArcelorMittal Nippon Steel India",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "Anakapalli",
+        "te": "అనకాపల్లి"
+      },
+      "lat": 17.41,
+      "lon": 82.73,
+      "stage": "grounded",
+      "investment": {
+        "en": "₹1.36 lakh crore",
+        "te": "₹1.36 లక్షల కోట్లు"
+      },
+      "jobs": {
+        "en": "About 1 lakh, direct and indirect (government estimate)",
+        "te": "ప్రత్యక్ష, పరోక్షంగా సుమారు 1 లక్ష (ప్రభుత్వ అంచనా)"
+      },
+      "summary": {
+        "en": "Integrated steel plant at Rajayyapeta, built in phases. First phase 8.2 million tonnes a year.",
+        "te": "రాజయ్యపేట వద్ద దశలవారీగా సమీకృత ఉక్కు కర్మాగారం. మొదటి దశ ఏటా 82 లక్షల టన్నులు."
+      },
+      "timeline": [
+        {
+          "date": "2026-03-23",
+          "text": {
+            "en": "Foundation stone laid",
+            "te": "శంకుస్థాపన"
+          }
+        },
+        {
+          "date": "2028-12",
+          "text": {
+            "en": "Government's expected start of manufacturing",
+            "te": "ఉత్పత్తి ప్రారంభంపై ప్రభుత్వ అంచనా"
+          }
+        }
+      ],
+      "note": {
+        "en": "Sources give different start dates (end-2028 to early 2029).",
+        "te": "ప్రారంభ తేదీపై మూలాల్లో తేడాలు ఉన్నాయి (2028 చివర నుంచి 2029 ఆరంభం)."
+      },
+      "sources": [
+        {
+          "title": "worldsteel: foundation stone",
+          "url": "https://worldsteel.org/media/industry-member-news/2026-member-news/foundation-stone-laid-for-am-ns-india-greenfield-steel-plant-in-andhra-pradesh-india/",
+          "date": "2026-03-23"
+        },
+        {
+          "title": "Deccan Chronicle: cost and jobs",
+          "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/arcelormittalnippon-steel-plant-foundation-laid-by-ap-cm-in-anakapalli-1945739",
+          "date": "2026-03-23"
+        },
+        {
+          "title": "ThePrint: manufacturing date",
+          "url": "https://theprint.in/india/governance/arcelormittal-nippon-steel-gets-started-on-building-indias-largest-greenfield-steel-plant-in-andhra/2887056",
+          "date": "2026-03"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "ntpc-hydrogen",
+      "name": {
+        "en": "Pudimadaka Green Hydrogen Hub",
+        "te": "పూడిమడక గ్రీన్ హైడ్రోజన్ హబ్"
+      },
+      "company": "NTPC Green Energy, NREDCAP",
+      "sector": {
+        "en": "Green energy",
+        "te": "హరిత ఇంధనం"
+      },
+      "district": {
+        "en": "Anakapalli",
+        "te": "అనకాపల్లి"
+      },
+      "lat": 17.5,
+      "lon": 83.0,
+      "stage": "grounded",
+      "investment": {
+        "en": "₹1.85 lakh crore",
+        "te": "₹1.85 లక్షల కోట్లు"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "Planned hub for green hydrogen, ammonia and methanol.",
+        "te": "గ్రీన్ హైడ్రోజన్, అమ్మోనియా, మిథనాల్ కోసం ప్రతిపాదిత హబ్."
+      },
+      "timeline": [
+        {
+          "date": "2025-01-08",
+          "text": {
+            "en": "Foundation stone laid",
+            "te": "శంకుస్థాపన"
+          }
+        },
+        {
+          "date": "2026-12-17",
+          "text": {
+            "en": "Union minister restates the plan",
+            "te": "కేంద్ర మంత్రి ప్రణాళికను మళ్లీ ప్రస్తావించారు"
+          }
+        }
+      ],
+      "note": {
+        "en": "Foundation stone laid; we found no confirmation of major construction.",
+        "te": "శంకుస్థాపన జరిగింది; ప్రధాన నిర్మాణంపై ధృవీకరణ దొరకలేదు."
+      },
+      "sources": [
+        {
+          "title": "NTPC: foundation stone",
+          "url": "https://ntpc.co.in/hi/node/2044",
+          "date": "2025-01"
+        },
+        {
+          "title": "Swarajya: ₹1.85 lakh crore plan",
+          "url": "https://swarajyamag.com/news-brief/ntpc-to-set-up-rs-185-lakh-crore-green-hydrogen-hub-near-visakhapatnam-announces-pralhad-joshi",
+          "date": "2026-12-18"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "cognizant-vizag",
+      "name": {
+        "en": "Cognizant Campus",
+        "te": "కాగ్నిజెంట్ క్యాంపస్"
+      },
+      "company": "Cognizant",
+      "sector": {
+        "en": "IT and data",
+        "te": "ఐటీ, డేటా"
+      },
+      "district": {
+        "en": "Visakhapatnam",
+        "te": "విశాఖపట్నం"
+      },
+      "lat": 17.86,
+      "lon": 83.39,
+      "stage": "grounded",
+      "investment": {
+        "en": "₹1,583 crore",
+        "te": "₹1,583 కోట్లు"
+      },
+      "jobs": {
+        "en": "8,000 planned",
+        "te": "8,000 (ప్రణాళిక)"
+      },
+      "summary": {
+        "en": "IT campus at Kapuluppada, built in three phases by 2033.",
+        "te": "కాపులుప్పాడ వద్ద 2033 నాటికి మూడు దశల్లో ఐటీ క్యాంపస్."
+      },
+      "timeline": [
+        {
+          "date": "2025-12-12",
+          "text": {
+            "en": "Groundbreaking",
+            "te": "భూమిపూజ"
+          }
+        },
+        {
+          "date": "2029",
+          "text": {
+            "en": "Target: first phase for 3,000 staff (early 2029)",
+            "te": "లక్ష్యం: 3,000 మందికి తొలి దశ (2029 ఆరంభం)"
+          }
+        },
+        {
+          "date": "2033",
+          "text": {
+            "en": "Target: all phases",
+            "te": "లక్ష్యం: అన్ని దశలు"
+          }
+        }
+      ],
+      "note": null,
+      "sources": [
+        {
+          "title": "Cognizant: groundbreaking",
+          "url": "https://news.cognizant.com/2025-12-12-Cognizant-breaks-ground-on-8000-seater-campus-in-Visakhapatnam",
+          "date": "2025-12-12"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "bpcl-refinery",
+      "name": {
+        "en": "BPCL Refinery and Petrochemicals",
+        "te": "BPCL రిఫైనరీ, పెట్రోకెమికల్స్"
+      },
+      "company": "Bharat Petroleum",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "Nellore",
+        "te": "నెల్లూరు"
+      },
+      "lat": 15.05,
+      "lon": 80.05,
+      "stage": "approved",
+      "investment": {
+        "en": "₹1,26,656 crore (company filing)",
+        "te": "₹1,26,656 కోట్లు (కంపెనీ నివేదిక)"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "New refinery and petrochemical complex near Ramayapatnam port.",
+        "te": "రామాయపట్నం పోర్టు సమీపంలో కొత్త రిఫైనరీ, పెట్రోకెమికల్ కాంప్లెక్స్."
+      },
+      "timeline": [
+        {
+          "date": "2025-10",
+          "text": {
+            "en": "Partnership agreement with Oil India",
+            "te": "ఆయిల్ ఇండియాతో ఒప్పందం"
+          }
+        },
+        {
+          "date": "2026-10-27",
+          "text": {
+            "en": "Environmental clearance",
+            "te": "పర్యావరణ అనుమతి"
+          }
+        },
+        {
+          "date": "2026-11",
+          "text": {
+            "en": "Company board approval",
+            "te": "కంపెనీ బోర్డు ఆమోదం"
+          }
+        },
+        {
+          "date": "2032-07",
+          "text": {
+            "en": "Expected commercial operations",
+            "te": "వాణిజ్య కార్యకలాపాల అంచనా"
+          }
+        }
+      ],
+      "note": {
+        "en": "Central government approval is still pending. Earlier reports gave end-2030 as the start date.",
+        "te": "కేంద్ర ప్రభుత్వ ఆమోదం ఇంకా పెండింగ్‌లో ఉంది. గతంలో 2030 చివర అని చెప్పారు."
+      },
+      "sources": [
+        {
+          "title": "PSU Connect: status and pending approvals",
+          "url": "https://www.psuconnect.in/psu-news/bpcl-outlines-1-27-lakh-crore-andhra-refinery-plan-at-investors-day",
+          "date": "2026-11"
+        },
+        {
+          "title": "S&P Global: board approval, 2032",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/113026-bpcl-approves-plan-for-new-refinery-petrochemical-complex-in-southern-india",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "OGJ: earlier 2030 target",
+          "url": "https://ogj.com/refining-processing/article/55336491/bpcls-petrochemical-plans-complement-indias-downstream-growth",
+          "date": ""
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "veligonda",
+      "name": {
+        "en": "Veligonda Project (Phase 1)",
+        "te": "వెలిగొండ ప్రాజెక్టు (మొదటి దశ)"
+      },
+      "company": "Government of Andhra Pradesh",
+      "sector": {
+        "en": "Irrigation",
+        "te": "సాగునీరు"
+      },
+      "district": {
+        "en": "Markapuram",
+        "te": "మార్కాపురం"
+      },
+      "lat": 15.7,
+      "lon": 79.1,
+      "stage": "operating",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Water released into Nallamala Sagar under the first phase.",
+        "te": "మొదటి దశలో నల్లమల సాగర్‌లోకి నీరు విడుదల."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Punjab Kesari (IANS): Polavaram and Veligonda review",
+          "url": "https://english.punjabkesari.com/india/chandrababu-naidu-asks-officials-to-complete-polavaram-project-by-april-2027/",
+          "date": "2026-12-08"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "pinnapuram",
+      "name": {
+        "en": "Pinnapuram Pumped Storage",
+        "te": "పిన్నాపురం పంప్డ్ స్టోరేజ్"
+      },
+      "company": "Greenko",
+      "sector": {
+        "en": "Green energy",
+        "te": "హరిత ఇంధనం"
+      },
+      "district": {
+        "en": "Nandyal",
+        "te": "నంద్యాల"
+      },
+      "lat": 15.62,
+      "lon": 78.25,
+      "stage": "operating",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "1,680 MW energy storage using two reservoirs, commissioned in 2025-26.",
+        "te": "1,680 మెగావాట్ల పంప్డ్ స్టోరేజ్; 2025-26లో ప్రారంభం."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Greenko annual report 2025-26",
+          "url": "https://www.greenkogroup.com/assets/Investor%20pdf's/IR%202025-26.pdf",
+          "date": "2026"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "south-coast-railway",
+      "name": {
+        "en": "South Coast Railway Zone",
+        "te": "దక్షిణ కోస్తా రైల్వే జోన్"
+      },
+      "company": "Indian Railways",
+      "sector": {
+        "en": "Transport",
+        "te": "రవాణా"
+      },
+      "district": {
+        "en": "Visakhapatnam",
+        "te": "విశాఖపట్నం"
+      },
+      "lat": 17.72,
+      "lon": 83.29,
+      "stage": "operating",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "New railway zone with headquarters in Visakhapatnam, in effect from 1 June 2026.",
+        "te": "విశాఖపట్నం కేంద్రంగా కొత్త రైల్వే జోన్; 2026 జూన్ 1 నుంచి అమలు."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "The Hawk (IANS): South Coast Railway notified",
+          "url": "https://www.thehawk.in/news/india/centre-notifies-south-coast-railway-zone-with-vizag-as-headquarters",
+          "date": "2026-05-05"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "kia-penukonda",
+      "name": {
+        "en": "Kia Car Plant",
+        "te": "కియా కార్ల కర్మాగారం"
+      },
+      "company": "Kia India",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "Sri Sathya Sai",
+        "te": "శ్రీ సత్యసాయి"
+      },
+      "lat": 14.1,
+      "lon": 77.6,
+      "stage": "operating",
+      "investment": {
+        "en": "Over ₹22,000 crore with suppliers",
+        "te": "పైగా ₹22,000 కోట్లు సరఫరాదారులతో కలిపి"
+      },
+      "jobs": {
+        "en": "24,237 direct (government figure)",
+        "te": "24,237 ప్రత్యక్ష (ప్రభుత్వ లెక్క)"
+      },
+      "summary": {
+        "en": "Car factory at Penukonda with 35 supplier units.",
+        "te": "పెనుకొండలో 35 అనుబంధ యూనిట్లతో కార్ల కర్మాగారం."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "ThePrint (PTI): investment pipeline",
+          "url": "https://theprint.in/economy/andhra-pradesh-converts-526-investment-proposals-worth-rs-17-2-lakh-cr-ahead-of-cii-summit/3095448/",
+          "date": "2026-11"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "handri-neeva",
+      "name": {
+        "en": "Handri-Neeva Canal Widening",
+        "te": "హంద్రీ-నీవా కాలువ విస్తరణ"
+      },
+      "company": "Government of Andhra Pradesh",
+      "sector": {
+        "en": "Irrigation",
+        "te": "సాగునీరు"
+      },
+      "district": {
+        "en": "Anantapur",
+        "te": "అనంతపురం"
+      },
+      "lat": 15.0,
+      "lon": 77.45,
+      "stage": "building",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Long canal carrying Krishna water to Rayalaseema; 92% of Phase 1 widening reported done in early 2026.",
+        "te": "రాయలసీమకు కృష్ణా నీరు తెచ్చే కాలువ; 2026 ఆరంభంలో మొదటి దశ విస్తరణ 92% పూర్తి."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Deccan Chronicle: irrigation review",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-naidu-stresses-quality-priority-for-completion-of-irrigation-projects-1942032",
+          "date": "2026-03"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "raipur-vizag",
+      "name": {
+        "en": "Raipur-Visakhapatnam Corridor",
+        "te": "రాయ్‌పూర్-విశాఖ కారిడార్"
+      },
+      "company": "NHAI",
+      "sector": {
+        "en": "Transport",
+        "te": "రవాణా"
+      },
+      "district": {
+        "en": "Vizianagaram",
+        "te": "విజయనగరం"
+      },
+      "lat": 18.3,
+      "lon": 83.25,
+      "stage": "building",
+      "investment": {
+        "en": "₹16,000 crore (whole corridor)",
+        "te": "₹16,000 కోట్లు (మొత్తం కారిడార్)"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "460 km highway corridor, reported 96% complete in November 2026.",
+        "te": "460 కి.మీ. రహదారి కారిడార్; 2026 నవంబర్ నాటికి 96% పూర్తి."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "The Hans India: Gadkari on road corridors",
+          "url": "https://www.thehansindia.com/amp/news/cities/visakhapatnam/rs-3l-cr-road-infra-projects-will-transform-ap-gadkari-1141907",
+          "date": "2026-11"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "bkv-corridor",
+      "name": {
+        "en": "Bengaluru-Kadapa-Vijayawada Corridor",
+        "te": "బెంగళూరు-కడప-విజయవాడ కారిడార్"
+      },
+      "company": "NHAI",
+      "sector": {
+        "en": "Transport",
+        "te": "రవాణా"
+      },
+      "district": {
+        "en": "Prakasam",
+        "te": "ప్రకాశం"
+      },
+      "lat": 15.6,
+      "lon": 79.6,
+      "stage": "building",
+      "investment": {
+        "en": "₹14,000 crore",
+        "te": "₹14,000 కోట్లు"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "Access-controlled highway, reported 70% complete in November 2026; target 2027.",
+        "te": "యాక్సెస్ కంట్రోల్డ్ హైవే; 2026 నవంబర్ నాటికి 70% పూర్తి; లక్ష్యం 2027."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "The Hans India: Gadkari on road corridors",
+          "url": "https://www.thehansindia.com/amp/news/cities/visakhapatnam/rs-3l-cr-road-infra-projects-will-transform-ap-gadkari-1141907",
+          "date": "2026-11"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "nh65",
+      "name": {
+        "en": "Hyderabad-Vijayawada Highway Six-Laning",
+        "te": "హైదరాబాద్-విజయవాడ హైవే ఆరు లేన్లు"
+      },
+      "company": "Government of India",
+      "sector": {
+        "en": "Transport",
+        "te": "రవాణా"
+      },
+      "district": {
+        "en": "NTR",
+        "te": "ఎన్టీఆర్"
+      },
+      "lat": 16.75,
+      "lon": 80.3,
+      "stage": "approved",
+      "investment": {
+        "en": "₹10,287 crore (226 km, two states)",
+        "te": "₹10,287 కోట్లు (226 కి.మీ., రెండు రాష్ట్రాలు)"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "Six-lane upgrade of National Highway 65, approved in December 2026.",
+        "te": "జాతీయ రహదారి 65ను ఆరు లేన్లకు విస్తరించేందుకు 2026 డిసెంబర్‌లో ఆమోదం."
+      },
+      "timeline": [],
+      "note": {
+        "en": "Approval does not mean construction has started.",
+        "te": "ఆమోదం అంటే నిర్మాణం మొదలైనట్లు కాదు."
+      },
+      "sources": [
+        {
+          "title": "The Hans India: NH-65 six-laning approved",
+          "url": "https://www.thehansindia.com/news/cities/amaravati/hyd-vja-highway-to-become-rs-10287-cr-economic-lifeline-1155475",
+          "date": "2026-12"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "amaravati-rail",
+      "name": {
+        "en": "Errupalem-Amaravati-Nambur Railway",
+        "te": "ఎర్రుపాలెం-అమరావతి-నంబూరు రైల్వే"
+      },
+      "company": "Indian Railways",
+      "sector": {
+        "en": "Transport",
+        "te": "రవాణా"
+      },
+      "district": {
+        "en": "Guntur",
+        "te": "గుంటూరు"
+      },
+      "lat": 16.42,
+      "lon": 80.45,
+      "stage": "approved",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "56 km new line linking Amaravati to the rail network.",
+        "te": "అమరావతిని రైల్వేతో కలిపే 56 కి.మీ. కొత్త మార్గం."
+      },
+      "timeline": [],
+      "note": {
+        "en": "Approval does not mean construction has started.",
+        "te": "ఆమోదం అంటే నిర్మాణం మొదలైనట్లు కాదు."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia: Errupalem-Amaravathi-Nambur line",
+          "url": "https://en.wikipedia.org/wiki/Errupalem%E2%80%93Amaravathi%E2%80%93Nambur_railway_line",
+          "date": ""
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "ramayapatnam-port",
+      "name": {
+        "en": "Ramayapatnam Port",
+        "te": "రామాయపట్నం పోర్టు"
+      },
+      "company": "AP Maritime Board",
+      "sector": {
+        "en": "Transport",
+        "te": "రవాణా"
+      },
+      "district": {
+        "en": "Nellore",
+        "te": "నెల్లూరు"
+      },
+      "lat": 15.02,
+      "lon": 80.03,
+      "stage": "building",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "New seaport, 78% physical progress reported in mid-2026.",
+        "te": "కొత్త ఓడరేవు; 2026 మధ్య నాటికి 78% పురోగతి."
+      },
+      "timeline": [],
+      "note": {
+        "en": "The progress figure is from mid-2026 and may be out of date.",
+        "te": "పురోగతి సంఖ్య 2026 మధ్య నాటిది; పాతది కావచ్చు."
+      },
+      "sources": [
+        {
+          "title": "Construction World: port progress",
+          "url": "https://www.constructionworld.in/transport-infrastructure/ports-and-shipping/three-greenfield-ports-four-fishing-harbours-to-boost-maritime-growth/93009",
+          "date": "2026-06"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "mulapeta-port",
+      "name": {
+        "en": "Mulapeta Port",
+        "te": "మూలపేట పోర్టు"
+      },
+      "company": "AP Maritime Board",
+      "sector": {
+        "en": "Transport",
+        "te": "రవాణా"
+      },
+      "district": {
+        "en": "Srikakulam",
+        "te": "శ్రీకాకుళం"
+      },
+      "lat": 18.53,
+      "lon": 84.33,
+      "stage": "building",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "New seaport, 75% physical progress reported in mid-2026.",
+        "te": "కొత్త ఓడరేవు; 2026 మధ్య నాటికి 75% పురోగతి."
+      },
+      "timeline": [],
+      "note": {
+        "en": "The progress figure is from mid-2026 and may be out of date.",
+        "te": "పురోగతి సంఖ్య 2026 మధ్య నాటిది; పాతది కావచ్చు."
+      },
+      "sources": [
+        {
+          "title": "Construction World: port progress",
+          "url": "https://www.constructionworld.in/transport-infrastructure/ports-and-shipping/three-greenfield-ports-four-fishing-harbours-to-boost-maritime-growth/93009",
+          "date": "2026-06"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "machilipatnam-port",
+      "name": {
+        "en": "Machilipatnam Port",
+        "te": "మచిలీపట్నం పోర్టు"
+      },
+      "company": "AP Maritime Board",
+      "sector": {
+        "en": "Transport",
+        "te": "రవాణా"
+      },
+      "district": {
+        "en": "Krishna",
+        "te": "కృష్ణా"
+      },
+      "lat": 16.2,
+      "lon": 81.14,
+      "stage": "building",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "New seaport, 57% physical progress reported in mid-2026.",
+        "te": "కొత్త ఓడరేవు; 2026 మధ్య నాటికి 57% పురోగతి."
+      },
+      "timeline": [],
+      "note": {
+        "en": "The progress figure is from mid-2026 and may be out of date.",
+        "te": "పురోగతి సంఖ్య 2026 మధ్య నాటిది; పాతది కావచ్చు."
+      },
+      "sources": [
+        {
+          "title": "Construction World: port progress",
+          "url": "https://www.constructionworld.in/transport-infrastructure/ports-and-shipping/three-greenfield-ports-four-fishing-harbours-to-boost-maritime-growth/93009",
+          "date": "2026-06"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "kakinada-gateway",
+      "name": {
+        "en": "Kakinada Gateway Port",
+        "te": "కాకినాడ గేట్‌వే పోర్టు"
+      },
+      "company": "AP Maritime Board",
+      "sector": {
+        "en": "Transport",
+        "te": "రవాణా"
+      },
+      "district": {
+        "en": "Kakinada",
+        "te": "కాకినాడ"
+      },
+      "lat": 17.1,
+      "lon": 82.35,
+      "stage": "building",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "New seaport, 41% progress in mid-2026; target March 2028.",
+        "te": "కొత్త ఓడరేవు; 41% పురోగతి; లక్ష్యం 2028 మార్చి."
+      },
+      "timeline": [],
+      "note": {
+        "en": "The progress figure is from mid-2026 and may be out of date.",
+        "te": "పురోగతి సంఖ్య 2026 మధ్య నాటిది; పాతది కావచ్చు."
+      },
+      "sources": [
+        {
+          "title": "Construction World: port progress",
+          "url": "https://www.constructionworld.in/transport-infrastructure/ports-and-shipping/three-greenfield-ports-four-fishing-harbours-to-boost-maritime-growth/93009",
+          "date": "2026-06"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "dagadarthi-airport",
+      "name": {
+        "en": "Dagadarthi Airport",
+        "te": "దగదర్తి విమానాశ్రయం"
+      },
+      "company": "APADCL",
+      "sector": {
+        "en": "Transport",
+        "te": "రవాణా"
+      },
+      "district": {
+        "en": "Nellore",
+        "te": "నెల్లూరు"
+      },
+      "lat": 14.65,
+      "lon": 79.9,
+      "stage": "approved",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "New airport near Nellore, approved by the state Cabinet.",
+        "te": "నెల్లూరు సమీపంలో కొత్త విమానాశ్రయం; రాష్ట్ర కేబినెట్ ఆమోదం."
+      },
+      "timeline": [],
+      "note": {
+        "en": "Approval does not mean construction has started.",
+        "te": "ఆమోదం అంటే నిర్మాణం మొదలైనట్లు కాదు."
+      },
+      "sources": [
+        {
+          "title": "Telangana Today: Cabinet clears Dagadarthi airport",
+          "url": "https://telanganatoday.com/andhra-pradesh-cabinet-clears-dagadarthi-greenfield-airport-project",
+          "date": ""
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "kuppam-airport",
+      "name": {
+        "en": "Kuppam Airport",
+        "te": "కుప్పం విమానాశ్రయం"
+      },
+      "company": "APADCL",
+      "sector": {
+        "en": "Transport",
+        "te": "రవాణా"
+      },
+      "district": {
+        "en": "Chittoor",
+        "te": "చిత్తూరు"
+      },
+      "lat": 12.75,
+      "lon": 78.37,
+      "stage": "approved",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Proposed airport with site clearance from the Centre.",
+        "te": "కేంద్రం నుంచి స్థల అనుమతి పొందిన ప్రతిపాదిత విమానాశ్రయం."
+      },
+      "timeline": [],
+      "note": {
+        "en": "Approval does not mean construction has started.",
+        "te": "ఆమోదం అంటే నిర్మాణం మొదలైనట్లు కాదు."
+      },
+      "sources": [
+        {
+          "title": "Construction World: site clearance",
+          "url": "https://www.constructionworld.in/transport-infrastructure/aviation-and-airport-infra/andhra-pradesh-gets-site-clearance-for-kuppam-srikakulam-airports/100217",
+          "date": "2026"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "palasa-airport",
+      "name": {
+        "en": "Srikakulam (Palasa) Airport",
+        "te": "శ్రీకాకుళం (పలాస) విమానాశ్రయం"
+      },
+      "company": "APADCL",
+      "sector": {
+        "en": "Transport",
+        "te": "రవాణా"
+      },
+      "district": {
+        "en": "Srikakulam",
+        "te": "శ్రీకాకుళం"
+      },
+      "lat": 18.75,
+      "lon": 84.4,
+      "stage": "approved",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Proposed airport with site clearance from the Centre.",
+        "te": "కేంద్రం నుంచి స్థల అనుమతి పొందిన ప్రతిపాదిత విమానాశ్రయం."
+      },
+      "timeline": [],
+      "note": {
+        "en": "Approval does not mean construction has started.",
+        "te": "ఆమోదం అంటే నిర్మాణం మొదలైనట్లు కాదు."
+      },
+      "sources": [
+        {
+          "title": "Construction World: site clearance",
+          "url": "https://www.constructionworld.in/transport-infrastructure/aviation-and-airport-infra/andhra-pradesh-gets-site-clearance-for-kuppam-srikakulam-airports/100217",
+          "date": "2026"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "amaravati-airport",
+      "name": {
+        "en": "Amaravati International Airport",
+        "te": "అమరావతి అంతర్జాతీయ విమానాశ్రయం"
+      },
+      "company": "APADCL",
+      "sector": {
+        "en": "Transport",
+        "te": "రవాణా"
+      },
+      "district": {
+        "en": "Guntur",
+        "te": "గుంటూరు"
+      },
+      "lat": 16.58,
+      "lon": 80.35,
+      "stage": "announced",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Planned greenfield airport for the capital region.",
+        "te": "రాజధాని ప్రాంతానికి ప్రతిపాదిత కొత్త విమానాశ్రయం."
+      },
+      "timeline": [],
+      "note": {
+        "en": "This is a stated plan or agreement, not construction. Many agreements change or do not go ahead.",
+        "te": "ఇది ప్రణాళిక లేదా ఒప్పందం మాత్రమే; నిర్మాణం కాదు. చాలా ఒప్పందాలు మారవచ్చు లేదా అమలు కాకపోవచ్చు."
+      },
+      "sources": [
+        {
+          "title": "Indian Infrastructure: Aviation Policy 2026-31",
+          "url": "https://indianinfrastructure.com/2026/07/03/andhra-pradesh-government-launches-aviation-policy-2026-2031/",
+          "date": "2026-07-03"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "krishnapatnam-node",
+      "name": {
+        "en": "Krishnapatnam Industrial Node",
+        "te": "కృష్ణపట్నం పారిశ్రామిక కేంద్రం"
+      },
+      "company": "NICDC / APIIC",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "Nellore",
+        "te": "నెల్లూరు"
+      },
+      "lat": 14.3,
+      "lon": 80.0,
+      "stage": "building",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Planned industrial city; over 50% of works done as of November 2026.",
+        "te": "పారిశ్రామిక నగరం; 2026 నవంబర్ నాటికి 50% పైగా పనులు."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Elets eGov: industrial node progress",
+          "url": "https://egov.eletsonline.com/2026/11/nicdc-showcases-andhra-pradesh-greenfield-smart-city-projects-at-cii/",
+          "date": "2026-11-16"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "orvakal-node",
+      "name": {
+        "en": "Orvakal Industrial Node",
+        "te": "ఓర్వకల్లు పారిశ్రామిక కేంద్రం"
+      },
+      "company": "NICDC / APIIC",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "Kurnool",
+        "te": "కర్నూలు"
+      },
+      "lat": 15.68,
+      "lon": 78.2,
+      "stage": "building",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Planned industrial city; about 30% done as of November 2026.",
+        "te": "పారిశ్రామిక నగరం; 2026 నవంబర్ నాటికి సుమారు 30% పూర్తి."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Elets eGov: industrial node progress",
+          "url": "https://egov.eletsonline.com/2026/11/nicdc-showcases-andhra-pradesh-greenfield-smart-city-projects-at-cii/",
+          "date": "2026-11-16"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "kopparthy-node",
+      "name": {
+        "en": "Kopparthy Industrial Node",
+        "te": "కొప్పర్తి పారిశ్రామిక కేంద్రం"
+      },
+      "company": "NICDC / APIIC",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "YSR Kadapa",
+        "te": "వైఎస్ఆర్ కడప"
+      },
+      "lat": 14.5,
+      "lon": 78.73,
+      "stage": "building",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Planned industrial city; about 12% done as of November 2026.",
+        "te": "పారిశ్రామిక నగరం; 2026 నవంబర్ నాటికి సుమారు 12% పూర్తి."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Elets eGov: industrial node progress",
+          "url": "https://egov.eletsonline.com/2026/11/nicdc-showcases-andhra-pradesh-greenfield-smart-city-projects-at-cii/",
+          "date": "2026-11-16"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "reliance-datacentre",
+      "name": {
+        "en": "Reliance AI Data Centres",
+        "te": "రిలయన్స్ AI డేటా సెంటర్లు"
+      },
+      "company": "Reliance Industries",
+      "sector": {
+        "en": "IT and data",
+        "te": "ఐటీ, డేటా"
+      },
+      "district": {
+        "en": "Vizianagaram",
+        "te": "విజయనగరం"
+      },
+      "lat": 18.0,
+      "lon": 83.42,
+      "stage": "approved",
+      "investment": {
+        "en": "About $17 billion",
+        "te": "సుమారు $17 బిలియన్"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "1.5 GW data centre cluster; first 500 MW targeted for October 2028.",
+        "te": "1.5 గిగావాట్ల డేటా సెంటర్లు; తొలి 500 మెగావాట్ల లక్ష్యం 2028 అక్టోబర్."
+      },
+      "timeline": [],
+      "note": {
+        "en": "Approval does not mean construction has started.",
+        "te": "ఆమోదం అంటే నిర్మాణం మొదలైనట్లు కాదు."
+      },
+      "sources": [
+        {
+          "title": "BW Businessworld: Reliance data centres",
+          "url": "https://www.businessworld.in/article/reliance-to-invest-17-bn-in-india-s-largest-data-centre-cluster-in-visakhapatnam-report-604462",
+          "date": "2026-04-28"
+        },
+        {
+          "title": "Goodreturns: Cabinet approvals",
+          "url": "https://www.goodreturns.in/news/andhra-pradesh-cabinet-clears-rs-1-42-lakh-crore-investments-ai-data-centre-011-1508481.html",
+          "date": "2026-05"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "digital-connexion",
+      "name": {
+        "en": "Digital Connexion AI Campus",
+        "te": "డిజిటల్ కనెక్షన్ AI క్యాంపస్"
+      },
+      "company": "Reliance, Brookfield, Digital Realty",
+      "sector": {
+        "en": "IT and data",
+        "te": "ఐటీ, డేటా"
+      },
+      "district": {
+        "en": "Visakhapatnam",
+        "te": "విశాఖపట్నం"
+      },
+      "lat": 17.8,
+      "lon": 83.25,
+      "stage": "announced",
+      "investment": {
+        "en": "$11 billion over five years",
+        "te": "$11 బిలియన్ ఐదేళ్లలో"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "1 GW data centre campus on 400 acres.",
+        "te": "400 ఎకరాల్లో 1 గిగావాట్ డేటా సెంటర్ క్యాంపస్."
+      },
+      "timeline": [],
+      "note": {
+        "en": "This is a stated plan or agreement, not construction. Many agreements change or do not go ahead.",
+        "te": "ఇది ప్రణాళిక లేదా ఒప్పందం మాత్రమే; నిర్మాణం కాదు. చాలా ఒప్పందాలు మారవచ్చు లేదా అమలు కాకపోవచ్చు."
+      },
+      "sources": [
+        {
+          "title": "MarketScreener (Reuters): Digital Connexion",
+          "url": "https://in.marketscreener.com/news/reliance-industries-jv-partners-to-invest-11-billion-in-india-ai-data-capacity-ce7d5ed2d181f620",
+          "date": "2025-11"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "airtrunk",
+      "name": {
+        "en": "AirTrunk Data Centre Campuses",
+        "te": "ఎయిర్‌ట్రంక్ డేటా సెంటర్లు"
+      },
+      "company": "AirTrunk India, JCK Infra",
+      "sector": {
+        "en": "IT and data",
+        "te": "ఐటీ, డేటా"
+      },
+      "district": {
+        "en": "Anakapalli",
+        "te": "అనకాపల్లి"
+      },
+      "lat": 17.62,
+      "lon": 83.05,
+      "stage": "announced",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Agreement for data centre campuses of 1,400 MW.",
+        "te": "1,400 మెగావాట్ల డేటా సెంటర్లకు ఒప్పందం."
+      },
+      "timeline": [],
+      "note": {
+        "en": "This is a stated plan or agreement, not construction. Many agreements change or do not go ahead.",
+        "te": "ఇది ప్రణాళిక లేదా ఒప్పందం మాత్రమే; నిర్మాణం కాదు. చాలా ఒప్పందాలు మారవచ్చు లేదా అమలు కాకపోవచ్చు."
+      },
+      "sources": [
+        {
+          "title": "Deccan Chronicle: summit commitments",
+          "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/cm-holds-investor-talks-as-ap-secures-141-lakh-crore-commitments-2004252",
+          "date": "2026-11"
+        },
+        {
+          "title": "DC Market Insights: India data centres",
+          "url": "https://www.dcmarketinsights.com/data/data-centers/india",
+          "date": "2026-12"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "colt-rmz",
+      "name": {
+        "en": "Colt DCS-RMZ Data Centre",
+        "te": "కోల్ట్-RMZ డేటా సెంటర్"
+      },
+      "company": "Colt DCS, RMZ",
+      "sector": {
+        "en": "IT and data",
+        "te": "ఐటీ, డేటా"
+      },
+      "district": {
+        "en": "Visakhapatnam",
+        "te": "విశాఖపట్నం"
+      },
+      "lat": 17.9,
+      "lon": 83.37,
+      "stage": "announced",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Planned hyperscale data centre campus of 1,250 MW.",
+        "te": "1,250 మెగావాట్ల భారీ డేటా సెంటర్ ప్రణాళిక."
+      },
+      "timeline": [],
+      "note": {
+        "en": "This is a stated plan or agreement, not construction. Many agreements change or do not go ahead.",
+        "te": "ఇది ప్రణాళిక లేదా ఒప్పందం మాత్రమే; నిర్మాణం కాదు. చాలా ఒప్పందాలు మారవచ్చు లేదా అమలు కాకపోవచ్చు."
+      },
+      "sources": [
+        {
+          "title": "DC Market Insights: India data centres",
+          "url": "https://www.dcmarketinsights.com/data/data-centers/india",
+          "date": "2026-12"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "tcs-vizag",
+      "name": {
+        "en": "TCS Campus",
+        "te": "టీసీఎస్ క్యాంపస్"
+      },
+      "company": "Tata Consultancy Services",
+      "sector": {
+        "en": "IT and data",
+        "te": "ఐటీ, డేటా"
+      },
+      "district": {
+        "en": "Visakhapatnam",
+        "te": "విశాఖపట్నం"
+      },
+      "lat": 17.79,
+      "lon": 83.36,
+      "stage": "grounded",
+      "investment": {
+        "en": "₹1,370 crore",
+        "te": "₹1,370 కోట్లు"
+      },
+      "jobs": {
+        "en": "12,000 (planned)",
+        "te": "12,000 (ప్రణాళిక)"
+      },
+      "summary": {
+        "en": "IT development centre on 21 acres.",
+        "te": "21 ఎకరాల్లో ఐటీ అభివృద్ధి కేంద్రం."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Business Standard: TCS and Cognizant land deals",
+          "url": "https://www.business-standard.com/industry/news/cognizant-andhra-gets-21-acre-it-campus-lease-for-99-paise-125062000681_1.html",
+          "date": "2025-06"
+        },
+        {
+          "title": "Explore My City: Visakhapatnam IT companies",
+          "url": "https://exploremycity.in/top-20-it-companies-powering-visakhapatnams-2026-tech-boom/",
+          "date": "2026-09"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "infosys-vizag",
+      "name": {
+        "en": "Infosys Campus",
+        "te": "ఇన్ఫోసిస్ క్యాంపస్"
+      },
+      "company": "Infosys",
+      "sector": {
+        "en": "IT and data",
+        "te": "ఐటీ, డేటా"
+      },
+      "district": {
+        "en": "Visakhapatnam",
+        "te": "విశాఖపట్నం"
+      },
+      "lat": 17.77,
+      "lon": 83.38,
+      "stage": "announced",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Permanent campus planned on 20 acres at Endada.",
+        "te": "ఎండాడలో 20 ఎకరాల్లో శాశ్వత క్యాంపస్ ప్రణాళిక."
+      },
+      "timeline": [],
+      "note": {
+        "en": "This is a stated plan or agreement, not construction. Many agreements change or do not go ahead.",
+        "te": "ఇది ప్రణాళిక లేదా ఒప్పందం మాత్రమే; నిర్మాణం కాదు. చాలా ఒప్పందాలు మారవచ్చు లేదా అమలు కాకపోవచ్చు."
+      },
+      "sources": [
+        {
+          "title": "ETV Bharat: Infosys campus",
+          "url": "https://www.etvbharat.com/en/bharat/infosys-to-set-up-permanent-campus-in-visakhapatnam-20-acres-allotted-at-endada-enn25121602033",
+          "date": "2025-12-16"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "sattva-vizag",
+      "name": {
+        "en": "Sattva Vantage IT Campus",
+        "te": "సత్వ ఐటీ క్యాంపస్"
+      },
+      "company": "Sattva Group",
+      "sector": {
+        "en": "IT and data",
+        "te": "ఐటీ, డేటా"
+      },
+      "district": {
+        "en": "Visakhapatnam",
+        "te": "విశాఖపట్నం"
+      },
+      "lat": 17.83,
+      "lon": 83.33,
+      "stage": "grounded",
+      "investment": {
+        "en": "₹1,500 crore",
+        "te": "₹1,500 కోట్లు"
+      },
+      "jobs": {
+        "en": "25,000+ (company estimate)",
+        "te": "25,000+ (కంపెనీ అంచనా)"
+      },
+      "summary": {
+        "en": "Mixed-use IT campus; groundbreaking held in December 2025.",
+        "te": "ఐటీ క్యాంపస్; 2025 డిసెంబర్‌లో భూమిపూజ."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Explore My City: Visakhapatnam IT companies",
+          "url": "https://exploremycity.in/top-20-it-companies-powering-visakhapatnams-2026-tech-boom/",
+          "date": "2026-09"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "aerogrid",
+      "name": {
+        "en": "AeroGrid Data Network",
+        "te": "ఏరోగ్రిడ్ డేటా నెట్‌వర్క్"
+      },
+      "company": "AeroGrid / Data Dynamics",
+      "sector": {
+        "en": "IT and data",
+        "te": "ఐటీ, డేటా"
+      },
+      "district": {
+        "en": "Anakapalli",
+        "te": "అనకాపల్లి"
+      },
+      "lat": 17.68,
+      "lon": 82.95,
+      "stage": "approved",
+      "investment": {
+        "en": "₹1,03,018 crore",
+        "te": "₹1,03,018 కోట్లు"
+      },
+      "jobs": {
+        "en": "3,120",
+        "te": "3,120"
+      },
+      "summary": {
+        "en": "Data infrastructure project, cleared on 18 December 2026.",
+        "te": "డేటా మౌలిక సదుపాయాల ప్రాజెక్టు; 2026 డిసెంబర్ 18న ఆమోదం."
+      },
+      "timeline": [],
+      "note": {
+        "en": "Approval does not mean construction has started.",
+        "te": "ఆమోదం అంటే నిర్మాణం మొదలైనట్లు కాదు."
+      },
+      "sources": [
+        {
+          "title": "Deccan Chronicle: SIPB clears 19 projects",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-sipb-clears-19-projects-worth-120826-crore-2015304",
+          "date": "2026-12-18"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "reliance-eg",
+      "name": {
+        "en": "Reliance East Godavari Investment",
+        "te": "రిలయన్స్ తూర్పు గోదావరి పెట్టుబడి"
+      },
+      "company": "Reliance Industries",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "East Godavari",
+        "te": "తూర్పు గోదావరి"
+      },
+      "lat": 17.0,
+      "lon": 81.8,
+      "stage": "announced",
+      "investment": {
+        "en": "₹2.73 lakh crore",
+        "te": "₹2.73 లక్షల కోట్లు"
+      },
+      "jobs": {
+        "en": "5,000",
+        "te": "5,000"
+      },
+      "summary": {
+        "en": "Largest single commitment at the November 2026 investment summit.",
+        "te": "2026 నవంబర్ పెట్టుబడుల సదస్సులో అతిపెద్ద ప్రతిపాదన."
+      },
+      "timeline": [],
+      "note": {
+        "en": "This is a stated plan or agreement, not construction. Many agreements change or do not go ahead.",
+        "te": "ఇది ప్రణాళిక లేదా ఒప్పందం మాత్రమే; నిర్మాణం కాదు. చాలా ఒప్పందాలు మారవచ్చు లేదా అమలు కాకపోవచ్చు."
+      },
+      "sources": [
+        {
+          "title": "The Week: summit day-one agreements",
+          "url": "https://www.theweek.in/news/biz-tech/2026/11/13/reliance-greenko-kia-lead-andhra-pradeshs-5-84-lakh-crore-investment-haul-at-cii-summit-in-vizag.html",
+          "date": "2026-11-13"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "kia-expansion",
+      "name": {
+        "en": "Kia Second Plant",
+        "te": "కియా రెండో ప్లాంట్"
+      },
+      "company": "Kia India",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "Sri Sathya Sai",
+        "te": "శ్రీ సత్యసాయి"
+      },
+      "lat": 14.2,
+      "lon": 77.7,
+      "stage": "announced",
+      "investment": {
+        "en": "About $2 billion",
+        "te": "సుమారు $2 బిలియన్"
+      },
+      "jobs": {
+        "en": "Nearly 12,000",
+        "te": "దాదాపు 12,000"
+      },
+      "summary": {
+        "en": "Extra plant to raise yearly capacity from 4.3 to 6.3 lakh vehicles.",
+        "te": "ఏటా వాహన సామర్థ్యాన్ని 4.3 నుంచి 6.3 లక్షలకు పెంచే ప్లాంట్."
+      },
+      "timeline": [],
+      "note": {
+        "en": "This is a stated plan or agreement, not construction. Many agreements change or do not go ahead.",
+        "te": "ఇది ప్రణాళిక లేదా ఒప్పందం మాత్రమే; నిర్మాణం కాదు. చాలా ఒప్పందాలు మారవచ్చు లేదా అమలు కాకపోవచ్చు."
+      },
+      "sources": [
+        {
+          "title": "NewsMeter: Kia expansion",
+          "url": "https://newsmeter.in/regional/andhra-pradesh/cii-summit-cm-naidu-announces-investors-protection-act-to-safeguard-investments-in-andhra-779183",
+          "date": "2026-11"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "hero-tirupati",
+      "name": {
+        "en": "Hero MotoCorp Investment",
+        "te": "హీరో మోటోకార్ప్ పెట్టుబడి"
+      },
+      "company": "Hero MotoCorp",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "Tirupati",
+        "te": "తిరుపతి"
+      },
+      "lat": 13.65,
+      "lon": 79.55,
+      "stage": "announced",
+      "investment": {
+        "en": "₹1,457 crore",
+        "te": "₹1,457 కోట్లు"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "Two-wheeler maker's commitment in Tirupati district.",
+        "te": "తిరుపతి జిల్లాలో ద్విచక్ర వాహన సంస్థ పెట్టుబడి ప్రతిపాదన."
+      },
+      "timeline": [],
+      "note": {
+        "en": "This is a stated plan or agreement, not construction. Many agreements change or do not go ahead.",
+        "te": "ఇది ప్రణాళిక లేదా ఒప్పందం మాత్రమే; నిర్మాణం కాదు. చాలా ఒప్పందాలు మారవచ్చు లేదా అమలు కాకపోవచ్చు."
+      },
+      "sources": [
+        {
+          "title": "The Week: summit day-one agreements",
+          "url": "https://www.theweek.in/news/biz-tech/2026/11/13/reliance-greenko-kia-lead-andhra-pradeshs-5-84-lakh-crore-investment-haul-at-cii-summit-in-vizag.html",
+          "date": "2026-11-13"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "royal-enfield",
+      "name": {
+        "en": "Royal Enfield Plant",
+        "te": "రాయల్ ఎన్‌ఫీల్డ్ కర్మాగారం"
+      },
+      "company": "Eicher Motors",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "Tirupati",
+        "te": "తిరుపతి"
+      },
+      "lat": 13.5,
+      "lon": 79.85,
+      "stage": "approved",
+      "investment": {
+        "en": "₹2,508 crore",
+        "te": "₹2,508 కోట్లు"
+      },
+      "jobs": {
+        "en": "3,000",
+        "te": "3,000"
+      },
+      "summary": {
+        "en": "New motorcycle factory at Satyavedu.",
+        "te": "సత్యవేడులో కొత్త మోటార్‌సైకిల్ కర్మాగారం."
+      },
+      "timeline": [],
+      "note": {
+        "en": "Approval does not mean construction has started.",
+        "te": "ఆమోదం అంటే నిర్మాణం మొదలైనట్లు కాదు."
+      },
+      "sources": [
+        {
+          "title": "APAC News Network: Cabinet approvals",
+          "url": "https://apacnewsnetwork.com/2026/05/andhra-pradesh-cabinet-clears-rs-1-4-lakh-cr-investments-across-ai-clean-energy-manufacturing/",
+          "date": "2026-05-15"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "daikin",
+      "name": {
+        "en": "Daikin Air Conditioner Unit",
+        "te": "డైకిన్ ఏసీ యూనిట్"
+      },
+      "company": "Daikin",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "Tirupati",
+        "te": "తిరుపతి"
+      },
+      "lat": 13.6,
+      "lon": 79.97,
+      "stage": "approved",
+      "investment": {
+        "en": "₹2,475 crore",
+        "te": "₹2,475 కోట్లు"
+      },
+      "jobs": {
+        "en": "5,150",
+        "te": "5,150"
+      },
+      "summary": {
+        "en": "Air conditioner manufacturing at Sri City.",
+        "te": "శ్రీ సిటీలో ఎయిర్ కండిషనర్ల తయారీ."
+      },
+      "timeline": [],
+      "note": {
+        "en": "Approval does not mean construction has started.",
+        "te": "ఆమోదం అంటే నిర్మాణం మొదలైనట్లు కాదు."
+      },
+      "sources": [
+        {
+          "title": "Deccan Herald: SIPB approvals",
+          "url": "https://www.deccanherald.com/india/andhra-pradesh/andhra-sipb-approves-total-of-rs-33000-crore-worth-of-investments-for-19-projects-3542724",
+          "date": "2025-05"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "reliance-consumer",
+      "name": {
+        "en": "Reliance Consumer Products Unit",
+        "te": "రిలయన్స్ కన్స్యూమర్ యూనిట్"
+      },
+      "company": "Reliance Consumer Products",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "Kurnool",
+        "te": "కర్నూలు"
+      },
+      "lat": 15.6,
+      "lon": 78.15,
+      "stage": "approved",
+      "investment": {
+        "en": "₹1,425 crore",
+        "te": "₹1,425 కోట్లు"
+      },
+      "jobs": {
+        "en": "100",
+        "te": "100"
+      },
+      "summary": {
+        "en": "Consumer goods unit at Orvakal.",
+        "te": "ఓర్వకల్లులో వినియోగ వస్తువుల యూనిట్."
+      },
+      "timeline": [],
+      "note": {
+        "en": "Approval does not mean construction has started.",
+        "te": "ఆమోదం అంటే నిర్మాణం మొదలైనట్లు కాదు."
+      },
+      "sources": [
+        {
+          "title": "Deccan Chronicle: SIPB clears 19 projects",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-sipb-clears-19-projects-worth-120826-crore-2015304",
+          "date": "2026-12-18"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "indichip",
+      "name": {
+        "en": "Indichip Semiconductor Facility",
+        "te": "ఇండిచిప్ సెమీకండక్టర్ యూనిట్"
+      },
+      "company": "Indichip Semiconductors",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "Kurnool",
+        "te": "కర్నూలు"
+      },
+      "lat": 15.75,
+      "lon": 78.05,
+      "stage": "announced",
+      "investment": {
+        "en": "₹22,976 crore",
+        "te": "₹22,976 కోట్లు"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "Proposed semiconductor facility.",
+        "te": "ప్రతిపాదిత సెమీకండక్టర్ కర్మాగారం."
+      },
+      "timeline": [],
+      "note": {
+        "en": "This is a stated plan or agreement, not construction. Many agreements change or do not go ahead.",
+        "te": "ఇది ప్రణాళిక లేదా ఒప్పందం మాత్రమే; నిర్మాణం కాదు. చాలా ఒప్పందాలు మారవచ్చు లేదా అమలు కాకపోవచ్చు."
+      },
+      "sources": [
+        {
+          "title": "Business Standard: Rayalaseema pipeline",
+          "url": "https://www.business-standard.com/india-news/andhra-s-rayalaseema-attracts-over-4-5-trn-investments-across-275-projects-126070500360_1.html",
+          "date": "2026-07-05"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "renew-wafer",
+      "name": {
+        "en": "ReNew Solar Wafer Plant",
+        "te": "రీన్యూ సోలార్ వేఫర్ ప్లాంట్"
+      },
+      "company": "ReNew",
+      "sector": {
+        "en": "Green energy",
+        "te": "హరిత ఇంధనం"
+      },
+      "district": {
+        "en": "Anakapalli",
+        "te": "అనకాపల్లి"
+      },
+      "lat": 17.55,
+      "lon": 82.9,
+      "stage": "grounded",
+      "investment": {
+        "en": "₹4,200 crore",
+        "te": "₹4,200 కోట్లు"
+      },
+      "jobs": {
+        "en": "Over 2,100 direct and indirect",
+        "te": "పైగా 2,100 ప్రత్యక్ష, పరోక్ష"
+      },
+      "summary": {
+        "en": "6.5 GW solar ingot and wafer factory; foundation stone April 2026.",
+        "te": "6.5 గిగావాట్ల సోలార్ వేఫర్ కర్మాగారం; 2026 ఏప్రిల్‌లో శంకుస్థాపన."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "ReNew press release",
+          "url": "https://www.renew.com/press-release/renew-to-set-up-6-5-gw-solar-ingot-wafer-facility-in-andhra-pradesh-with-investment-of-inr-4-200-crore",
+          "date": "2026-04-23"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "renew-hybrid",
+      "name": {
+        "en": "ReNew Hybrid Power Project",
+        "te": "రీన్యూ హైబ్రిడ్ విద్యుత్ ప్రాజెక్టు"
+      },
+      "company": "ReNew",
+      "sector": {
+        "en": "Green energy",
+        "te": "హరిత ఇంధనం"
+      },
+      "district": {
+        "en": "Anantapur",
+        "te": "అనంతపురం"
+      },
+      "lat": 14.75,
+      "lon": 77.55,
+      "stage": "announced",
+      "investment": {
+        "en": "₹22,000 crore",
+        "te": "₹22,000 కోట్లు"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "Solar, wind and battery project of about 2.8 GW.",
+        "te": "సుమారు 2.8 గిగావాట్ల సౌర, పవన, బ్యాటరీ ప్రాజెక్టు."
+      },
+      "timeline": [],
+      "note": {
+        "en": "This is a stated plan or agreement, not construction. Many agreements change or do not go ahead.",
+        "te": "ఇది ప్రణాళిక లేదా ఒప్పందం మాత్రమే; నిర్మాణం కాదు. చాలా ఒప్పందాలు మారవచ్చు లేదా అమలు కాకపోవచ్చు."
+      },
+      "sources": [
+        {
+          "title": "Business Standard: ReNew investments",
+          "url": "https://www.business-standard.com/companies/news/renew-energy-investment-andhra-pradesh-green-projects-82000-cr-125111301165_1.html",
+          "date": "2025-11"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "reliance-cbg",
+      "name": {
+        "en": "Reliance Biogas Plants",
+        "te": "రిలయన్స్ బయోగ్యాస్ ప్లాంట్లు"
+      },
+      "company": "Reliance Bio Energy",
+      "sector": {
+        "en": "Green energy",
+        "te": "హరిత ఇంధనం"
+      },
+      "district": {
+        "en": "Prakasam",
+        "te": "ప్రకాశం"
+      },
+      "lat": 15.4,
+      "lon": 79.5,
+      "stage": "building",
+      "investment": {
+        "en": "₹65,000 crore (500 plants)",
+        "te": "₹65,000 కోట్లు (500 ప్లాంట్లు)"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "Compressed biogas programme; first pilot launched at Kanigiri in April 2025.",
+        "te": "కంప్రెస్డ్ బయోగ్యాస్ కార్యక్రమం; 2025 ఏప్రిల్‌లో కనిగిరిలో తొలి ప్లాంట్."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "The South First: where big investments stand",
+          "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradeshs-investments-is-it-all-hat-and-no-cattle/",
+          "date": "2025-10"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "zentari",
+      "name": {
+        "en": "Zentari Renewables Project",
+        "te": "జెంటారీ పునరుత్పాదక ప్రాజెక్టు"
+      },
+      "company": "Zentari / Castor One",
+      "sector": {
+        "en": "Green energy",
+        "te": "హరిత ఇంధనం"
+      },
+      "district": {
+        "en": "Kurnool",
+        "te": "కర్నూలు"
+      },
+      "lat": 15.45,
+      "lon": 77.85,
+      "stage": "approved",
+      "investment": {
+        "en": "₹4,992 crore",
+        "te": "₹4,992 కోట్లు"
+      },
+      "jobs": {
+        "en": "950",
+        "te": "950"
+      },
+      "summary": {
+        "en": "Renewable power project cleared in December 2026.",
+        "te": "2026 డిసెంబర్‌లో ఆమోదం పొందిన విద్యుత్ ప్రాజెక్టు."
+      },
+      "timeline": [],
+      "note": {
+        "en": "Approval does not mean construction has started.",
+        "te": "ఆమోదం అంటే నిర్మాణం మొదలైనట్లు కాదు."
+      },
+      "sources": [
+        {
+          "title": "Deccan Chronicle: SIPB clears 19 projects",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-sipb-clears-19-projects-worth-120826-crore-2015304",
+          "date": "2026-12-18"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "greenzen",
+      "name": {
+        "en": "Greenzen Renewable Units",
+        "te": "గ్రీన్‌జెన్ పునరుత్పాదక యూనిట్లు"
+      },
+      "company": "Greenzen Renewable Energy",
+      "sector": {
+        "en": "Green energy",
+        "te": "హరిత ఇంధనం"
+      },
+      "district": {
+        "en": "Anantapur",
+        "te": "అనంతపురం"
+      },
+      "lat": 14.55,
+      "lon": 77.2,
+      "stage": "approved",
+      "investment": {
+        "en": "₹7,540 crore (three units)",
+        "te": "₹7,540 కోట్లు (మూడు యూనిట్లు)"
+      },
+      "jobs": {
+        "en": "900",
+        "te": "900"
+      },
+      "summary": {
+        "en": "Three renewable energy units, including one at Brahmasamudram.",
+        "te": "బ్రహ్మసముద్రం సహా మూడు పునరుత్పాదక ఇంధన యూనిట్లు."
+      },
+      "timeline": [],
+      "note": {
+        "en": "Approval does not mean construction has started.",
+        "te": "ఆమోదం అంటే నిర్మాణం మొదలైనట్లు కాదు."
+      },
+      "sources": [
+        {
+          "title": "Deccan Chronicle: SIPB clears 19 projects",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-sipb-clears-19-projects-worth-120826-crore-2015304",
+          "date": "2026-12-18"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "amca",
+      "name": {
+        "en": "Fighter Jet Flight Test Centre",
+        "te": "యుద్ధ విమాన పరీక్షా కేంద్రం"
+      },
+      "company": "Aeronautical Development Agency",
+      "sector": {
+        "en": "Defence and space",
+        "te": "రక్షణ, అంతరిక్షం"
+      },
+      "district": {
+        "en": "Sri Sathya Sai",
+        "te": "శ్రీ సత్యసాయి"
+      },
+      "lat": 14.15,
+      "lon": 77.79,
+      "stage": "grounded",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Flight testing centre for India's AMCA stealth fighter programme at Puttaparthi.",
+        "te": "పుట్టపర్తిలో AMCA స్టెల్త్ యుద్ధ విమాన పరీక్షా కేంద్రం."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "Defence Star: Puttaparthi ground-breaking",
+          "url": "https://www.defencestar.in/defence-news/india-mod-ada-amca-factory-andhra-pradesh/11545/",
+          "date": "2026-05-15"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "madakasira",
+      "name": {
+        "en": "Madakasira Defence Energetics",
+        "te": "మడకశిర రక్షణ ఎనర్జెటిక్స్"
+      },
+      "company": "Agneyastra Energetics and others",
+      "sector": {
+        "en": "Defence and space",
+        "te": "రక్షణ, అంతరిక్షం"
+      },
+      "district": {
+        "en": "Sri Sathya Sai",
+        "te": "శ్రీ సత్యసాయి"
+      },
+      "lat": 13.95,
+      "lon": 77.3,
+      "stage": "grounded",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Defence energetics and ammunition plants; ground broken in May 2026.",
+        "te": "రక్షణ ఎనర్జెటిక్స్, మందుగుండు కర్మాగారాలు; 2026 మేలో భూమిపూజ."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "The Federal: defence hub",
+          "url": "https://thefederal.com/category/states/south/andhra-pradesh/how-andhra-emerging-major-defence-hub-244199",
+          "date": "2026-05"
+        },
+        {
+          "title": "Defence Star: Puttaparthi ground-breaking",
+          "url": "https://www.defencestar.in/defence-news/india-mod-ada-amca-factory-andhra-pradesh/11545/",
+          "date": "2026-05-15"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "drone-city",
+      "name": {
+        "en": "Orvakal Drone City",
+        "te": "ఓర్వకల్లు డ్రోన్ సిటీ"
+      },
+      "company": "Consortium of eight drone companies",
+      "sector": {
+        "en": "Defence and space",
+        "te": "రక్షణ, అంతరిక్షం"
+      },
+      "district": {
+        "en": "Kurnool",
+        "te": "కర్నూలు"
+      },
+      "lat": 15.7,
+      "lon": 78.3,
+      "stage": "announced",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Planned cluster for drone manufacturing.",
+        "te": "డ్రోన్ తయారీ కోసం ప్రతిపాదిత క్లస్టర్."
+      },
+      "timeline": [],
+      "note": {
+        "en": "This is a stated plan or agreement, not construction. Many agreements change or do not go ahead.",
+        "te": "ఇది ప్రణాళిక లేదా ఒప్పందం మాత్రమే; నిర్మాణం కాదు. చాలా ఒప్పందాలు మారవచ్చు లేదా అమలు కాకపోవచ్చు."
+      },
+      "sources": [
+        {
+          "title": "Defence Star: Puttaparthi ground-breaking",
+          "url": "https://www.defencestar.in/defence-news/india-mod-ada-amca-factory-andhra-pradesh/11545/",
+          "date": "2026-05-15"
+        },
+        {
+          "title": "The Federal: defence hub",
+          "url": "https://thefederal.com/category/states/south/andhra-pradesh/how-andhra-emerging-major-defence-hub-244199",
+          "date": "2026-05"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "quantum-valley",
+      "name": {
+        "en": "Amaravati Quantum Valley",
+        "te": "అమరావతి క్వాంటం వ్యాలీ"
+      },
+      "company": "Government of Andhra Pradesh and partners",
+      "sector": {
+        "en": "IT and data",
+        "te": "ఐటీ, డేటా"
+      },
+      "district": {
+        "en": "Guntur",
+        "te": "గుంటూరు"
+      },
+      "lat": 16.5,
+      "lon": 80.48,
+      "stage": "grounded",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Quantum technology park; foundation stone laid in February 2026.",
+        "te": "క్వాంటం టెక్నాలజీ పార్క్; 2026 ఫిబ్రవరిలో శంకుస్థాపన."
+      },
+      "timeline": [],
+      "note": null,
+      "sources": [
+        {
+          "title": "AIR News: Quantum Valley foundation stone",
+          "url": "https://www.newsonair.gov.in/amaravati-to-become-indias-first-quantum-valley-says-minister-jitendra-singh-2/",
+          "date": "2026-02-07"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "agnikula",
+      "name": {
+        "en": "Agnikula Rocket Facility",
+        "te": "అగ్నికుల్ రాకెట్ యూనిట్"
+      },
+      "company": "Agnikula Cosmos",
+      "sector": {
+        "en": "Defence and space",
+        "te": "రక్షణ, అంతరిక్షం"
+      },
+      "district": {
+        "en": "Tirupati",
+        "te": "తిరుపతి"
+      },
+      "lat": 13.8,
+      "lon": 80.05,
+      "stage": "announced",
+      "investment": {
+        "en": "₹510 crore",
+        "te": "₹510 కోట్లు"
+      },
+      "jobs": {
+        "en": "350",
+        "te": "350"
+      },
+      "summary": {
+        "en": "Rocket manufacturing and orbital data centre facility.",
+        "te": "రాకెట్ తయారీ, ఆర్బిటల్ డేటా సెంటర్ యూనిట్."
+      },
+      "timeline": [],
+      "note": {
+        "en": "This is a stated plan or agreement, not construction. Many agreements change or do not go ahead.",
+        "te": "ఇది ప్రణాళిక లేదా ఒప్పందం మాత్రమే; నిర్మాణం కాదు. చాలా ఒప్పందాలు మారవచ్చు లేదా అమలు కాకపోవచ్చు."
+      },
+      "sources": [
+        {
+          "title": "Deccan Chronicle: summit commitments",
+          "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/cm-holds-investor-talks-as-ap-secures-141-lakh-crore-commitments-2004252",
+          "date": "2026-11"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "jindal-mining",
+      "name": {
+        "en": "Jindal Mining Investment",
+        "te": "జిందాల్ మైనింగ్ పెట్టుబడి"
+      },
+      "company": "Jindal Group",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "Prakasam",
+        "te": "ప్రకాశం"
+      },
+      "lat": 15.55,
+      "lon": 79.9,
+      "stage": "announced",
+      "investment": {
+        "en": "₹15,000 crore",
+        "te": "₹15,000 కోట్లు"
+      },
+      "jobs": {
+        "en": "2,500",
+        "te": "2,500"
+      },
+      "summary": {
+        "en": "Planned mining operations in Prakasam district.",
+        "te": "ప్రకాశం జిల్లాలో ప్రతిపాదిత మైనింగ్."
+      },
+      "timeline": [],
+      "note": {
+        "en": "This is a stated plan or agreement, not construction. Many agreements change or do not go ahead.",
+        "te": "ఇది ప్రణాళిక లేదా ఒప్పందం మాత్రమే; నిర్మాణం కాదు. చాలా ఒప్పందాలు మారవచ్చు లేదా అమలు కాకపోవచ్చు."
+      },
+      "sources": [
+        {
+          "title": "Deccan Chronicle: summit commitments",
+          "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/cm-holds-investor-talks-as-ap-secures-141-lakh-crore-commitments-2004252",
+          "date": "2026-11"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "am-green-aluminium",
+      "name": {
+        "en": "AM Green Aluminium Complex",
+        "te": "AM గ్రీన్ అల్యూమినియం కాంప్లెక్స్"
+      },
+      "company": "AM Green",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "Kakinada",
+        "te": "కాకినాడ"
+      },
+      "lat": 17.12,
+      "lon": 82.3,
+      "stage": "announced",
+      "investment": {
+        "en": "₹4,000 crore",
+        "te": "₹4,000 కోట్లు"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "Green aluminium complex proposed at Uppada.",
+        "te": "ఉప్పాడ వద్ద ప్రతిపాదిత గ్రీన్ అల్యూమినియం కాంప్లెక్స్."
+      },
+      "timeline": [],
+      "note": {
+        "en": "This is a stated plan or agreement, not construction. Many agreements change or do not go ahead.",
+        "te": "ఇది ప్రణాళిక లేదా ఒప్పందం మాత్రమే; నిర్మాణం కాదు. చాలా ఒప్పందాలు మారవచ్చు లేదా అమలు కాకపోవచ్చు."
+      },
+      "sources": [
+        {
+          "title": "AIR News: 2025 summit agreements",
+          "url": "https://www.newsonair.gov.in/andhra-pradesh-attracts-over-rs-11-lakh-crore-investments-at-cii-partnership-summit-2025-visakhapatnam",
+          "date": "2025-11-15"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "polavaram-nallamala",
+      "name": {
+        "en": "Polavaram-Nallamala Sagar Link",
+        "te": "పోలవరం-నల్లమల సాగర్ అనుసంధానం"
+      },
+      "company": "Government of Andhra Pradesh",
+      "sector": {
+        "en": "Irrigation",
+        "te": "సాగునీరు"
+      },
+      "district": {
+        "en": "Palnadu",
+        "te": "పల్నాడు"
+      },
+      "lat": 16.2,
+      "lon": 79.7,
+      "stage": "announced",
+      "investment": null,
+      "jobs": null,
+      "summary": {
+        "en": "Proposed link to move Godavari water towards drier areas.",
+        "te": "గోదావరి నీటిని కరవు ప్రాంతాలకు తరలించే ప్రతిపాదన."
+      },
+      "timeline": [],
+      "note": {
+        "en": "This is a stated plan or agreement, not construction. Many agreements change or do not go ahead.",
+        "te": "ఇది ప్రణాళిక లేదా ఒప్పందం మాత్రమే; నిర్మాణం కాదు. చాలా ఒప్పందాలు మారవచ్చు లేదా అమలు కాకపోవచ్చు."
+      },
+      "sources": [
+        {
+          "title": "Deccan Chronicle: irrigation review",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-naidu-stresses-quality-priority-for-completion-of-irrigation-projects-1942032",
+          "date": "2026-03"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    }
+  ]
+}
