@@ -26,7 +26,7 @@ add a timeline entry and a source, and change `lastChecked`.
 ## Before you publish it online
 - Open every source link and confirm each figure.
 - Have a native speaker review the Telugu.
-- Check the licence/terms of the map data (github.com/udit-001/india-maps-data).
+- District boundaries: LGD data from India Geodata (https://yashveeeeeeer.github.io/india-geodata/downloads/districts/), file LGD_Districts.geojsonl.7z, CC0, accessed 26 Dec 2026.
 - Check how the map's state boundary should be shown under Indian map rules.
 - `server.py` is for local use. Use proper hosting for the public site.
 - There is no admin page, login or database yet.
