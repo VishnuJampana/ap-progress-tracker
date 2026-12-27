@@ -1,12 +1,21 @@
 # AP Progress Tracker (independent)
 
-## Run it on your computer
-1. Install Python 3.8 or newer.
-2. Open a terminal in this folder.
-3. Run `python server.py` (on Mac: `python3 server.py`).
-4. Open http://127.0.0.1:8000
+**Live site: https://vishnujampana.github.io/ap-progress-tracker/static/**
 
-Another port: `python server.py 8080`
+Just click the link. Nothing to install.
+
+Contact: business.jampana@gmail.com
+
+## Run it on your own computer (optional, for editing)
+You only need this to try changes before publishing them.
+1. Download this repository (Code > Download ZIP) and unzip it.
+2. Install Python 3.8 or newer.
+3. Open a terminal in the unzipped folder.
+4. Run `python3 server.py` (on Windows: `python server.py`) and leave that window open.
+5. While it is running, open `http://127.0.0.1:8000` in the browser on the same computer.
+
+The `127.0.0.1` address is not a public link: it works only while step 4 is running.
+If port 8000 is busy, run `python3 server.py 8080` and use `http://127.0.0.1:8080`.
 
 ## Where things are
 | File | What it does |
@@ -23,10 +32,10 @@ Another port: `python server.py 8080`
 Set `stage` to `announced`, `approved`, `grounded`, `building` or `operating`,
 add a timeline entry and a source, and change `lastChecked`.
 
-## Before you publish it online
+## Checks still to do
 - Open every source link and confirm each figure.
 - Have a native speaker review the Telugu.
 - District boundaries: LGD data from India Geodata (https://yashveeeeeeer.github.io/india-geodata/downloads/districts/), file LGD_Districts.geojsonl.7z, CC0, accessed 26 Dec 2026.
 - Check how the map's state boundary should be shown under Indian map rules.
-- `server.py` is for local use. Use proper hosting for the public site.
+- `server.py` is for local use only. The public site is hosted on GitHub Pages.
 - There is no admin page, login or database yet.
