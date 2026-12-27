@@ -14,7 +14,8 @@ const SRC=[
  ["APEDB policy repository","https://www.apedb.ap.gov.in/policyrepository.html"],
  ["IBEF: Andhra Pradesh profile (economy, power)","https://www.ibef.org/states/andhra-pradesh.aspx"],
  ["The Hans India: sector parks planned by APIIC","https://www.thehansindia.com/news/cities/amaravati/ap-building-indias-next-manufacturing-powerhouse-1142651"],
- ["eGov: industrial corridors and land bank","https://egov.eletsonline.com/2026/07/andhra-pradesh-where-public-finance-meets-private-oppurtunity/"]
+ ["eGov: industrial corridors and land bank","https://egov.eletsonline.com/2026/07/andhra-pradesh-where-public-finance-meets-private-oppurtunity/"],
+ ["Government of Andhra Pradesh: Project Status Report, November 2026 (APIIC)","https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf"]
 ];
 const ref=(...n)=>`<sup>${n.map(i=>`<button type="button" class="ref" data-src="${i}" aria-label="Source ${i}">${i}</button>`).join("")}</sup>`;
 const tile=(big,small,i)=>`<div class="stat reveal" style="--i:${i}"><b>${big}</b><span>${small}</span></div>`;
@@ -26,7 +27,7 @@ function invest(){
 <section class="center hero"><div class="wrap"><p class="small reveal">${L("Invest in Andhra Pradesh · Updated 26 December 2026","ఆంధ్రప్రదేశ్‌లో పెట్టుబడి · 26 డిసెంబరు 2026 నవీకరణ")}</p>
 <h1 class="reveal">${L("The window is open. Build in Andhra now.","అవకాశం ఇప్పుడే. ఆంధ్రలో నిర్మించండి.")}</h1>
 <p class="lead reveal" style="--i:1">${L("Capital subsidy, tax reimbursement, cheaper power and a government competing on speed. These terms belong to a policy period that runs from 2024 to 2029, so the early movers get the most room to use them.","మూలధన రాయితీ, పన్ను తిరిగి చెల్లింపు, చౌక విద్యుత్, వేగంపై పోటీపడే ప్రభుత్వం. ఈ నిబంధనలు 2024–2029 విధాన కాలానికి చెందినవి; ముందు వచ్చినవారికే ఎక్కువ ప్రయోజనం.")}</p>
-<div class="stats">${tile(L("₹32.49L cr","₹32.49 లక్షల కోట్లు"),`${L("investment proposed since June 2024, across 714 projects","2024 జూన్ నుంచి 714 ప్రాజెక్టుల్లో ప్రతిపాదిత పెట్టుబడి")}${ref(2)}`,2)}${tile("25.3%",`${L("of India's proposed investment, April to December 2025","దేశ ప్రతిపాదిత పెట్టుబడుల్లో వాటా, 2025 ఏప్రిల్–డిసెంబరు")}${ref(4)}`,3)}${tile("$2.4T",`${L("the economy Andhra is aiming for by 2047","2047 నాటికి లక్ష్యంగా పెట్టుకున్న ఆర్థిక వ్యవస్థ")}${ref(3)}`,4)}</div></div></section>
+<div class="stats">${tile(L("₹22.6L cr","₹22.6 లక్షల కోట్లు"),`${L("proposed across 714 projects since June 2024, as of the November 2026 status report, before that month's summit","2024 జూన్ నుంచి 714 ప్రాజెక్టుల్లో ప్రతిపాదనలు; 2026 నవంబరు స్థితి నివేదిక, ఆ నెల సదస్సుకు ముందు")}${ref(SRC.length)}`,2)}${tile("25.3%",`${L("of India's proposed investment, April to December 2025","దేశ ప్రతిపాదిత పెట్టుబడుల్లో వాటా, 2025 ఏప్రిల్–డిసెంబరు")}${ref(4)}`,3)}${tile("$2.4T",`${L("the economy Andhra is aiming for by 2047","2047 నాటికి లక్ష్యంగా పెట్టుకున్న ఆర్థిక వ్యవస్థ")}${ref(3)}`,4)}</div></div></section>
 
 ${sec(L("The ambition: a $2.4 trillion economy","లక్ష్యం: 2.4 ట్రిలియన్ డాలర్ల ఆర్థిక వ్యవస్థ"),`<p class="lead reveal">${L("Swarna Andhra 2047 targets about ₹308 lakh crore, or $2.4 trillion, by 2047-48.","స్వర్ణాంధ్ర 2047 లక్ష్యం: 2047-48 నాటికి సుమారు ₹308 లక్షల కోట్లు (2.4 ట్రిలియన్ డాలర్లు).")}${ref(3)} ${L("The state economy is roughly $214 billion today,","ప్రస్తుతం రాష్ట్ర ఆర్థిక వ్యవస్థ సుమారు 214 బిలియన్ డాలర్లు,")}${ref(12)} ${L("so the plan needs more than ten times that. It cannot happen without private business.","అంటే పది రెట్లకు పైగా పెరగాలి. ప్రైవేటు వ్యాపారం లేకుండా అది సాధ్యం కాదు.")}</p>`,true)}
 
