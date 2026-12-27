@@ -6,14 +6,14 @@ const T = {
   announced:"Announced",approved:"Approved",grounded:"Grounded",building:"Building",operating:"Operating",
   district:"District",company:"Company",sector:"Sector",invest:"Investment",jobs:"Jobs",none:"Not collected yet",timeline:"Timeline",sources:"Sources",checked:"Last updated",note:"Worth knowing",back:"← All projects",empty:"No projects at this stage yet.",error:"Could not load the data. Is server.py running?",missing:"Page not found.",
   disclaimer:"Independent project. Not affiliated with the Telugu Desam Party, the Government of Andhra Pradesh or any company listed.",mapnote:"District boundaries: Local Government Directory data via India Geodata, CC0 (26 districts; newer districts are not shown). Page views are counted anonymously with GoatCounter, without cookies.",
-  abouth:"How this tracker works",about1:"Announced: a company or government has stated a plan. Approved: a board or government body has cleared it. Grounded: groundbreaking or foundation stone. Building: a source reports construction. Operating: it is in use.",about2:"We do not estimate completion percentages. Dates for future milestones are targets and can change."},
+  abouth:"How this tracker works",about1:"Announced: a company or government has stated a plan. Approved: a board or government body has cleared it. Grounded: groundbreaking or foundation stone. Building: a source reports construction. Operating: it is in use.",contacth:"Contact",contact:"Questions, corrections or feedback? Email",about2:"We do not estimate completion percentages. Dates for future milestones are targets and can change."},
  te:{mine:"నా జిల్లా",upd:"నవీకరణలు",report:"తప్పు తెలియజేయండి",projects:"ప్రాజెక్టులు",investnav:"పెట్టుబడి",future:"భవిష్యత్ ప్రణాళికలు",allsec:"అన్ని రంగాలు",alld:"అన్ని జిల్లాలు",search:"ప్రాజెక్టులు వెతకండి",open:"పూర్తి వివరాలు",close:"మూసివేయి",found:"ప్రాజెక్టులు",tapd:"జిల్లాను తాకితే దగ్గరగా కనిపిస్తుంది. చుక్కను తాకితే ప్రాజెక్టు వివరాలు.",reset:"రాష్ట్రం మొత్తం",futureh:"తర్వాత ఏం రాబోతోంది",futuresub:"ప్రకటించినవి లేదా ఆమోదించినవి. వీటి నిర్మాణం ధృవీకరించలేదు.",about:"గురించి",switch:"English",hero:"ఆంధ్రప్రదేశ్ — ప్రాజెక్టుల వారీగా.",sub:"ఏది ప్రతిపాదించారు, ఏది ప్రారంభమైంది, ఏది పనిచేస్తోంది. ప్రతి అంకెకు మూలం ఉంది.",
   lakh:"లక్షల కోట్ల రూపాయలు",asof:"2026 నవంబర్ నాటి ప్రభుత్వ గణాంకాలు. ఇప్పటికే పనిచేస్తున్న ప్రాజెక్టుల అధికారిక మొత్తం మాకు దొరకలేదు.",source:"మూలం",
   map:"పటంలో",all:"అన్నీ",tracked:"పరిశీలిస్తున్న ప్రాజెక్టులు",sample:"ప్రధాన ప్రాజెక్టుల ఎంపిక; రాష్ట్రంలోని ప్రతి ప్రాజెక్టు కాదు.",
   announced:"ప్రకటించారు",approved:"ఆమోదం",grounded:"శంకుస్థాపన",building:"నిర్మాణంలో",operating:"పనిచేస్తోంది",
   district:"జిల్లా",company:"సంస్థ",sector:"రంగం",invest:"పెట్టుబడి",jobs:"ఉద్యోగాలు",none:"ఇంకా సేకరించలేదు",timeline:"కాలక్రమం",sources:"మూలాలు",checked:"చివరి నవీకరణ",note:"గమనించాల్సినవి",back:"← అన్ని ప్రాజెక్టులు",empty:"ఈ దశలో ఇంకా ప్రాజెక్టులు లేవు.",error:"సమాచారం లోడ్ కాలేదు. server.py నడుస్తోందా?",missing:"పేజీ కనబడలేదు.",
   disclaimer:"ఇది స్వతంత్ర ప్రాజెక్టు. తెలుగుదేశం పార్టీ, ఆంధ్రప్రదేశ్ ప్రభుత్వం లేదా ఇక్కడ పేర్కొన్న సంస్థలతో సంబంధం లేదు.",mapnote:"జిల్లా సరిహద్దులు: లోకల్ గవర్నమెంట్ డైరెక్టరీ డేటా, India Geodata ద్వారా, CC0 (26 జిల్లాలు; కొత్త జిల్లాలు చూపలేదు). పేజీ వీక్షణలను GoatCounter ద్వారా, కుకీలు లేకుండా, అజ్ఞాతంగా లెక్కిస్తాము.",
-  abouth:"ఈ ట్రాకర్ ఎలా పనిచేస్తుంది",about1:"ప్రకటించారు: ప్రణాళిక వెల్లడించారు. ఆమోదం: బోర్డు లేదా ప్రభుత్వ సంస్థ అనుమతించింది. శంకుస్థాపన: భూమిపూజ జరిగింది. నిర్మాణంలో: పనులు జరుగుతున్నట్లు మూలం ఉంది. పనిచేస్తోంది: వినియోగంలో ఉంది.",about2:"పూర్తి శాతాలను మేము అంచనా వేయము. భవిష్యత్ తేదీలు లక్ష్యాలు మాత్రమే; మారవచ్చు."}
+  contacth:"సంప్రదించండి",contact:"ప్రశ్నలు, సవరణలు లేదా అభిప్రాయాల కోసం ఈమెయిల్ చేయండి:",abouth:"ఈ ట్రాకర్ ఎలా పనిచేస్తుంది",about1:"ప్రకటించారు: ప్రణాళిక వెల్లడించారు. ఆమోదం: బోర్డు లేదా ప్రభుత్వ సంస్థ అనుమతించింది. శంకుస్థాపన: భూమిపూజ జరిగింది. నిర్మాణంలో: పనులు జరుగుతున్నట్లు మూలం ఉంది. పనిచేస్తోంది: వినియోగంలో ఉంది.",about2:"పూర్తి శాతాలను మేము అంచనా వేయము. భవిష్యత్ తేదీలు లక్ష్యాలు మాత్రమే; మారవచ్చు."}
 };
 const STAGES=["announced","approved","grounded","building","operating"];
 const app=document.getElementById("app");
@@ -178,7 +178,7 @@ function render(scroll){
   else if(page==="projects") html=cards();
   else if(page==="future") html=future();
   else if(ROUTES[page]) html=ROUTES[page]();
-  else if(page==="about") html=`<section><div class="wrap"><h2>${t("abouth")}</h2><p>${t("about1")}</p><p class="lead">${t("about2")}</p></div></section>`;
+  else if(page==="about") html=`<section><div class="wrap"><h2>${t("abouth")}</h2><p>${t("about1")}</p><p class="lead">${t("about2")}</p><h3>${t("contacth")}</h3><p>${t("contact")} <a href="mailto:business.jampana@gmail.com">business.jampana@gmail.com</a></p></div></section>`;
   else html=home();
   app.innerHTML=`<div class="${scroll?"view":""}">${html}</div>`;
   if(scroll) window.scrollTo({top:0,behavior:"instant"});
