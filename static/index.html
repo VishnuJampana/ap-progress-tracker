@@ -19,5 +19,11 @@
 <script src="invest.js"></script>
 <script src="extra.js"></script>
 <script src="app.js"></script>
+<script>
+/* Count each page view, including the #/ pages */
+window.goatcounter={path:function(){return location.pathname+location.hash}};
+addEventListener("hashchange",function(){window.goatcounter.count&&window.goatcounter.count()});
+</script>
+<script data-goatcounter="https://vishnujampana.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
