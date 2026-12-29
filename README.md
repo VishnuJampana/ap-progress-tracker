@@ -19,7 +19,7 @@ If port 8000 is busy, run `python3 server.py 8080` and use `http://127.0.0.1:808
 
 ## News refresh
 `.github/workflows/news.yml` runs `tools/fetch_news.py` twice a day and saves headlines to `data/news.json`.
-To run it now: Actions tab > Refresh AP news > Run workflow. Policies and tourist places are edited by hand in `static/now.js`.
+To run it now: Actions tab > Refresh AP news > Run workflow. Headlines are sorted into sectors by keywords in the script. Policies, tourist places and photo credits are edited by hand in `static/now.js`. Photos come from Wikimedia Commons under their own licences.
 
 ## Where things are
 | File | What it does |
