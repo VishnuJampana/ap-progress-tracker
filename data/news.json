@@ -1,53 +1,102 @@
 {
- "updated": "2026-12-29T20:12:44Z",
+ "updated": "2026-12-29T20:24:05Z",
  "items": [
+  {
+   "title": "Justice to Polavaram oustees assured",
+   "url": "https://www.thehansindia.com/andhra-pradesh/justice-to-polavaram-oustees-assured-1157365",
+   "source": "The Hans India",
+   "cat": "infra",
+   "date": "2026-12-29T20:17:47Z"
+  },
+  {
+   "title": "AP targets 250 MSME listings on BSE in three years",
+   "url": "https://www.thehansindia.com/news/cities/amaravati/ap-targets-250-msme-listings-on-bse-in-three-years-1157363",
+   "source": "The Hans India",
+   "cat": "industry",
+   "date": "2026-12-29T20:12:06Z"
+  },
+  {
+   "title": "AP moves many mega projects from ideas to execution",
+   "url": "https://www.thehansindia.com/news/cities/amaravati/ap-moves-many-mega-projects-from-ideas-to-execution-1157360",
+   "source": "The Hans India",
+   "cat": "infra",
+   "date": "2026-12-29T20:07:19Z"
+  },
+  {
+   "title": "RIL to invest Rs 1,425 cr more on new manufacturing plant in Kurnool",
+   "url": "https://www.thehansindia.com/news/cities/amaravati/ril-to-invest-rs-1425-cr-more-on-new-manufacturing-plant-in-kurnool-1157359",
+   "source": "The Hans India",
+   "cat": "industry",
+   "date": "2026-12-29T20:05:48Z"
+  },
   {
    "title": "ANU signs MoU with Takshasila for MA programme with UPSC coaching",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/anu-signs-mou-with-takshasila-for-ma-programme-with-upsc-coaching/article71869536.ece",
    "source": "The Hindu",
-   "cat": "investment",
+   "cat": "business",
    "date": "2026-12-29T15:11:38Z"
   },
   {
    "title": "Atchannaidu seeks Centre’s support to shield horticulture from El Nino impact",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/atchannaidu-seeks-centres-support-to-shield-horticulture-from-el-nino-impact/article71869024.ece",
    "source": "The Hindu",
-   "cat": "projects",
+   "cat": "agri",
    "date": "2026-12-29T15:01:43Z"
+  },
+  {
+   "title": "Andhra Pradesh offers RTGS platform as testbed for quantum-safe solutions",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-offers-rtgs-platform-as-testbed-for-quantum-safe-solutions/article71869181.ece",
+   "source": "The Hindu",
+   "cat": "tech",
+   "date": "2026-12-29T14:40:41Z"
+  },
+  {
+   "title": "JNTUA secures 56th rank in IIRF Artificial Intelligence Rankings 2026",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/jntu-anantapur-secures-56th-rank-in-iirf-artificial-intelligence-rankings-2026/article71867604.ece",
+   "source": "The Hindu",
+   "cat": "tech",
+   "date": "2026-12-29T14:37:55Z"
   },
   {
    "title": "Two-day agentic AI summit ‘AGENTIX 2K26’ begins at VIIT-Duvvada",
    "url": "https://www.thehindu.com/news/cities/Visakhapatnam/two-day-agentic-ai-summit-agentix-2k26-begins-at-viit-duvvada/article71868954.ece",
    "source": "The Hindu",
-   "cat": "investment",
+   "cat": "tech",
    "date": "2026-12-29T14:33:09Z"
+  },
+  {
+   "title": "Horticulture field staff receive training to tackle El Nino impacts",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/horticulture-field-staff-receive-training-to-tackle-el-nino-impacts/article71869254.ece",
+   "source": "The Hindu",
+   "cat": "agri",
+   "date": "2026-12-29T14:32:54Z"
   },
   {
    "title": "MP seeks special incentives for AI computing infra, semiconductor and data centre development",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/mp-seeks-special-incentives-for-ai-computing-infra-semiconductor-and-data-centre-development/article71869275.ece",
    "source": "The Hindu",
-   "cat": "investment",
+   "cat": "tech",
    "date": "2026-12-29T14:18:02Z"
   },
   {
    "title": "Kurnool school students launch indigenously built CubeSat DyuViksha-1",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/kurnool-school-students-build-cubesat-dyuviksha-1-launched-by-chandrababu-naidu/article71867636.ece",
    "source": "The Hindu",
-   "cat": "government",
+   "cat": "space",
    "date": "2026-12-29T13:34:11Z"
   },
   {
    "title": "NEP 2020 a boon for schoolchildren, boosts skill-based education, says CTU-A.P. Vice-Chancellor",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/nep-2020-a-boon-for-schoolchildren-boosts-skill-based-education-says-ctu-ap-vice-chancellor/article71868050.ece",
    "source": "The Hindu",
-   "cat": "government",
+   "cat": "health",
    "date": "2026-12-29T13:27:14Z"
   },
   {
    "title": "MP proposes dedicated mango production, export cluster in Nandyal",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-mp-byreddy-shabari-raises-plight-of-banganapalli-mango-farmers-in-lok-sabha/article71868584.ece",
    "source": "The Hindu",
-   "cat": "investment",
+   "cat": "agri",
    "date": "2026-12-29T12:56:00Z"
   },
   {
@@ -61,42 +110,91 @@
    "title": "Tobacco farmers split over role of FDI curbs in price fall in Andhra Pradesh",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/tobacco-farmers-split-over-role-of-fdi-curbs-in-price-fall-in-andhra-pradesh/article71868397.ece",
    "source": "The Hindu",
-   "cat": "government",
+   "cat": "agri",
    "date": "2026-12-29T12:21:17Z"
   },
   {
    "title": "Minister Veeranjaneya Swamy makes surprise visit to IIT and NEET centre in Tadikonda",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/minister-inspects-tadikonda-iit-neet-excellence-centre/article71868269.ece",
    "source": "The Hindu",
-   "cat": "government",
+   "cat": "health",
    "date": "2026-12-29T11:20:48Z"
   },
   {
    "title": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-bats-for-expansion-of-apsrtc-cargo-services-to-villages/article71865045.ece",
    "source": "The Hindu",
-   "cat": "government",
+   "cat": "infra",
    "date": "2026-12-28T23:17:11Z"
+  },
+  {
+   "title": "SRM-AP hosts women’s Mallakhamb championship",
+   "url": "https://www.thehansindia.com/news/cities/amaravati/srm-ap-hosts-womens-mallakhamb-championship-1157048",
+   "source": "The Hans India",
+   "cat": "sports",
+   "date": "2026-12-28T22:08:07Z"
+  },
+  {
+   "title": "Sri Vishnu thrills Kurnool students",
+   "url": "https://www.thehansindia.com/news/cities/kurnool/sri-vishnu-thrills-kurnool-students-1157033",
+   "source": "The Hans India",
+   "cat": "health",
+   "date": "2026-12-28T21:35:07Z"
+  },
+  {
+   "title": "AP leads investment race, says Vemireddy",
+   "url": "https://www.thehansindia.com/andhra-pradesh/ap-leads-investment-race-says-vemireddy-1157026",
+   "source": "The Hans India",
+   "cat": "business",
+   "date": "2026-12-28T21:19:18Z"
+  },
+  {
+   "title": "Tirupati: 51 students selected in placements",
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/tirupati-51-students-selected-in-placements-1157021",
+   "source": "The Hans India",
+   "cat": "health",
+   "date": "2026-12-28T21:10:21Z"
+  },
+  {
+   "title": "APSRTC to operate 1,300 special buses from Vizag for Sankranti",
+   "url": "https://www.thehansindia.com/news/cities/visakhapatnam/apsrtc-to-operate-1300-special-buses-from-vizag-for-sankranti-1157008",
+   "source": "The Hans India",
+   "cat": "infra",
+   "date": "2026-12-28T20:57:33Z"
+  },
+  {
+   "title": "Vijayawada: Health camp organised for sanitation workers",
+   "url": "https://www.thehansindia.com/news/cities/vijayawada/vijayawada-health-camp-organised-for-sanitation-workers-1156992",
+   "source": "The Hans India",
+   "cat": "health",
+   "date": "2026-12-28T20:38:18Z"
+  },
+  {
+   "title": "Eight Anganwadi students hospitalised after ‘consuming milk’ in Guntur district",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/eight-anganwadi-students-hospitalised-after-consuming-milk-in-guntur-district/article71865975.ece",
+   "source": "The Hindu",
+   "cat": "health",
+   "date": "2026-12-28T19:16:42Z"
   },
   {
    "title": "Amaravati Quantum Valley to host online meet on testbed for start-ups",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valley-to-host-online-meet-on-testbed-for-start-ups/article71866116.ece",
    "source": "The Hindu",
-   "cat": "investment",
+   "cat": "tech",
    "date": "2026-12-28T17:56:51Z"
   },
   {
    "title": "Tirupati MP pushes for govt.-school preference in higher education admissions",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/tirupati-mp-pushes-for-govt-school-preference-in-higher-education-admissions/article71865627.ece",
    "source": "The Hindu",
-   "cat": "government",
+   "cat": "health",
    "date": "2026-12-28T16:51:12Z"
   },
   {
    "title": "Andhra Pradesh seeks curbs on fish meal exports to ease aqua sector woes",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-seeks-curbs-on-fish-meal-exports-to-ease-aqua-sector-woes/article71866037.ece",
    "source": "The Hindu",
-   "cat": "investment",
+   "cat": "agri",
    "date": "2026-12-28T15:56:57Z"
   },
   {
@@ -131,28 +229,35 @@
    "title": "Vizianagaram to spend ₹200 crore on irrigation works under Jala Dhara-Jala Harathi",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/vizianagaram-to-spend-200-crore-on-irrigation-works-under-jala-dhara-jala-harathi/article71863803.ece",
    "source": "The Hindu",
-   "cat": "projects",
+   "cat": "infra",
    "date": "2026-12-28T14:47:07Z"
+  },
+  {
+   "title": "A.P. power utilities deny ‘Vidyut Recruitment 2026’ scam allegations; say process transparent",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-power-utilities-deny-vidyut-recruitment-2026-scam-allegations-say-process-transparent/article71865572.ece",
+   "source": "The Hindu",
+   "cat": "infra",
+   "date": "2026-12-28T14:45:37Z"
   },
   {
    "title": "CM Naidu calls for comprehensive report on crop losses caused by El-Nino and cyclones in Andhra Pradesh",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/cm-naidu-calls-for-comprehensive-report-on-crop-losses-caused-by-el-nino-and-cyclones-in-andhra-pradesh/article71865158.ece",
    "source": "The Hindu",
-   "cat": "projects",
+   "cat": "agri",
    "date": "2026-12-28T14:44:57Z"
   },
   {
    "title": "Andhra Pradesh Chief Minister unveils AI Living Labs at Secretariat",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-chief-minister-unveils-ai-living-labs-at-secretariat/article71865638.ece",
    "source": "The Hindu",
-   "cat": "government",
+   "cat": "tech",
    "date": "2026-12-28T14:42:03Z"
   },
   {
    "title": "Minister urges local youth to develop skills in construction industry",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/minister-urges-local-youth-to-develop-skills-in-construction-industry/article71865426.ece",
    "source": "The Hindu",
-   "cat": "investment",
+   "cat": "industry",
    "date": "2026-12-28T14:04:02Z"
   },
   {
@@ -161,6 +266,13 @@
    "source": "The Hindu",
    "cat": "tourism",
    "date": "2026-12-28T13:46:05Z"
+  },
+  {
+   "title": "Bus carrying 51 students from Telangana overturns in A.P.’s Eluru; minor injuries reported",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/bus-carrying-51-students-from-telangana-overturns-in-aps-eluru-minor-injuries-reported/article71861210.ece",
+   "source": "The Hindu",
+   "cat": "health",
+   "date": "2026-12-27T16:14:38Z"
   },
   {
    "title": "Pilgrims satisfied by Vaikunta Ekadasi arrangements, claims Endowments Minister Anam Ramanarayana Reddy",
@@ -180,14 +292,14 @@
    "title": "Groundwork begins on Naravaripalle’s 1MW solar plant",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/groundwork-begins-on-naravaripalles-1mw-solar-plant/article71862340.ece",
    "source": "The Hindu",
-   "cat": "investment",
+   "cat": "industry",
    "date": "2026-12-27T15:19:01Z"
   },
   {
    "title": "High-level panel working to resolve electricity employees’ issues: Minister",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/high-level-panel-working-to-resolve-electricity-employees-issues-minister/article71861852.ece",
    "source": "The Hindu",
-   "cat": "government",
+   "cat": "infra",
    "date": "2026-12-27T15:13:41Z"
   },
   {
@@ -205,6 +317,27 @@
    "date": "2026-12-27T14:35:43Z"
   },
   {
+   "title": "TTD to modernise ayurvedic pharmacy, resume drug production in phases",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/ttd-to-modernise-ayurvedic-pharmacy-resume-drug-production-in-phases/article71862036.ece",
+   "source": "The Hindu",
+   "cat": "industry",
+   "date": "2026-12-27T14:31:03Z"
+  },
+  {
+   "title": "25 years of Vijayawada edition: From a traditional learning centre to global education destination",
+   "url": "https://www.thehindu.com/news/cities/Vijayawada/c-from-a-traditional-learning-centre-to-global-education-destination/article71857432.ece",
+   "source": "The Hindu",
+   "cat": "health",
+   "date": "2026-12-27T02:53:05Z"
+  },
+  {
+   "title": "25 years of Vijayawada edition: Chronicling Vijayawada’s sporting heroes",
+   "url": "https://www.thehindu.com/news/cities/Vijayawada/25-years-of-vijayawada-edition-chronicling-vijayawadas-sporting-heroes/article71857425.ece",
+   "source": "The Hindu",
+   "cat": "sports",
+   "date": "2026-12-26T21:13:05Z"
+  },
+  {
    "title": "25 years of Vijayawada edition: A journey through the city’s history and heritage",
    "url": "https://www.thehindu.com/news/cities/Vijayawada/25-years-of-vijayawada-edition-a-journey-through-the-citys-history-and-heritage/article71857426.ece",
    "source": "The Hindu",
@@ -212,10 +345,24 @@
    "date": "2026-12-26T21:07:15Z"
   },
   {
+   "title": "25 years of Vijayawada edition: From trade hub to growth engine, Vijayawada reinvents itself time and again",
+   "url": "https://www.thehindu.com/news/cities/Vijayawada/25-years-of-vijayawada-edition-from-trade-hub-to-growth-engine-vijayawada-reinvents-itself-time-and-again/article71857400.ece",
+   "source": "The Hindu",
+   "cat": "business",
+   "date": "2026-12-26T21:04:38Z"
+  },
+  {
+   "title": "SRKREC team bags four awards at national Go-Kart Championship",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/srkrec-team-bags-four-awards-at-national-go-kart-championship/article71859850.ece",
+   "source": "The Hindu",
+   "cat": "sports",
+   "date": "2026-12-26T18:22:51Z"
+  },
+  {
    "title": "Government committed to supporting sportspersons, says Minister",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/government-committed-to-supporting-sportspersons-says-minister/article71859650.ece",
    "source": "The Hindu",
-   "cat": "government",
+   "cat": "sports",
    "date": "2026-12-26T15:03:27Z"
   },
   {
@@ -236,14 +383,14 @@
    "title": "Ambulance driver allegedly abandons woman, newborn on ghat road in ASR district; CM seeks report, directs stern action",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/ambulance-driver-allegedly-abandons-woman-newborn-on-ghat-road-in-asr-district-cm-seeks-report-directs-stern-action/article71859208.ece",
    "source": "The Hindu",
-   "cat": "projects",
+   "cat": "infra",
    "date": "2026-12-26T14:51:07Z"
   },
   {
    "title": "National-wide campaign on ‘Road Safety and Safe Driving’ reaches Vijayawada",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/national-wide-campaign-on-road-safety-and-safe-driving-reaches-vijayawada/article71859243.ece",
    "source": "The Hindu",
-   "cat": "projects",
+   "cat": "infra",
    "date": "2026-12-26T14:49:01Z"
   },
   {
@@ -257,7 +404,7 @@
    "title": "CM Naidu orders probe after alleged abandonment of postpartum woman on ASR district ghat road",
    "url": "https://www.thehindu.com/news/cities/Visakhapatnam/cm-naidu-orders-probe-after-alleged-abandonment-of-postpartum-woman-on-asr-district-ghat-road/article71858584.ece",
    "source": "The Hindu",
-   "cat": "projects",
+   "cat": "infra",
    "date": "2026-12-26T08:57:12Z"
   },
   {
@@ -271,15 +418,15 @@
    "title": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
    "source": "The Hindu",
-   "cat": "projects",
+   "cat": "industry",
    "date": "2026-12-25T19:22:16Z"
   },
   {
-   "title": "2026 marks a turning point for North Andhra’s transport and logistics sector",
-   "url": "https://www.thehindu.com/news/cities/Visakhapatnam/2026-marks-a-turning-point-for-north-andhras-transport-and-logistics-sector/article71852654.ece",
+   "title": "AP DSC-2026 exams to be held at 103 centres in five States from December 26",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-from-december-26/article71856526.ece",
    "source": "The Hindu",
-   "cat": "projects",
-   "date": "2026-12-25T18:51:25Z"
+   "cat": "health",
+   "date": "2026-12-25T19:20:04Z"
   },
   {
    "title": "Christmas holidays trigger tourist surge in Visakhapatnam, ASR district",
@@ -292,70 +439,112 @@
    "title": "Andhra Pradesh will become a platform for future space projects, says Chief Minister Chandrababu Naidu",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-will-become-a-platform-for-future-space-projects-says-chief-minister-chandrababu-naidu/article71856807.ece",
    "source": "The Hindu",
-   "cat": "projects",
+   "cat": "infra",
    "date": "2026-12-25T15:44:00Z"
   },
   {
    "title": "Near-space sector offers immense opportunities, says Andhra Pradesh Chief Minister Chandrababu Naidu",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/near-space-sector-offers-immense-opportunities-says-andhra-pradesh-chief-minister-chandrababu-naidu/article71856363.ece",
    "source": "The Hindu",
-   "cat": "government",
+   "cat": "space",
    "date": "2026-12-25T14:52:02Z"
+  },
+  {
+   "title": "Visakha Organic Mela 2027: Farm-fresh, eco-friendly products draw big crowds",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/visakha-organic-mela-2027-farm-fresh-eco-friendly-products-draw-big-crowds/article71856148.ece",
+   "source": "The Hindu",
+   "cat": "agri",
+   "date": "2026-12-25T11:34:29Z"
   },
   {
    "title": "Naidu urges new AEEs to boost A.P.’s power sector efficiency",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-urges-new-aees-to-boost-ap-power-sector-efficiency/article71854085.ece",
    "source": "The Hindu",
-   "cat": "government",
+   "cat": "infra",
    "date": "2026-12-24T17:40:23Z"
   },
   {
    "title": "‘Veer Baal Diwas’ to be observed across A.P. schools on December 26",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/veer-baal-diwas-to-be-observed-across-ap-schools-on-december-26/article71853777.ece",
    "source": "The Hindu",
-   "cat": "government",
+   "cat": "health",
    "date": "2026-12-24T17:19:21Z"
   },
   {
    "title": "Govt. aid to sportspersons through P4 scheme yielding positive results, says NTR Collector",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/govt-aid-to-sportspersons-through-p4-scheme-yielding-positive-results-says-ntr-collector/article71853490.ece",
    "source": "The Hindu",
-   "cat": "government",
+   "cat": "sports",
    "date": "2026-12-24T17:09:16Z"
+  },
+  {
+   "title": "APSRTC to operate 7,554 special buses for Sankranti",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-to-operate-7554-special-buses-for-sankranti/article71853467.ece",
+   "source": "The Hindu",
+   "cat": "infra",
+   "date": "2026-12-24T15:28:15Z"
+  },
+  {
+   "title": "Parents body cautions Bodhan AI Tutor should supplement, not replace, teachers",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/parents-body-in-andhra-pradesh-says-bodhan-ai-tutor-should-not-replace-teachers/article71851493.ece",
+   "source": "The Hindu",
+   "cat": "tech",
+   "date": "2026-12-24T13:58:42Z"
+  },
+  {
+   "title": "A year when Andhra Pradesh battled drought and flooding in the same agricultural hydrological year",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/a-year-when-andhra-pradesh-battled-both-drought-and-flooding-in-the-same-agricultural-hydrological-year/article71848996.ece",
+   "source": "The Hindu",
+   "cat": "agri",
+   "date": "2026-12-24T02:26:33Z"
   },
   {
    "title": "SFI criticises PPP model for government medical colleges",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/sfi-criticises-ppp-model-for-government-medical-colleges/article71849845.ece",
    "source": "The Hindu",
-   "cat": "government",
+   "cat": "health",
    "date": "2026-12-23T16:56:13Z"
   },
   {
    "title": "Leaders call for united agitation against Amaravati ORR land acquisition",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/leaders-call-for-united-agitation-against-amaravati-orr-land-acquisition/article71849401.ece",
    "source": "The Hindu",
-   "cat": "projects",
+   "cat": "infra",
    "date": "2026-12-23T15:54:38Z"
+  },
+  {
+   "title": "Andhra Pradesh to pilot KHOJ talent hunt for 2036 Olympics",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-to-pilot-khoj-talent-hunt-for-2036-olympics/article71849677.ece",
+   "source": "The Hindu",
+   "cat": "sports",
+   "date": "2026-12-23T15:13:05Z"
   },
   {
    "title": "Google project, data centres will transform North Andhra into AI hub, says Andhra CM Naidu",
    "url": "https://www.thehindu.com/news/cities/Visakhapatnam/google-project-data-centres-will-transform-north-andhra-into-ai-hub-says-andhra-cm-naidu/article71848413.ece",
    "source": "The Hindu",
-   "cat": "investment",
+   "cat": "tech",
    "date": "2026-12-23T13:56:02Z"
+  },
+  {
+   "title": "APPCB and AP-Genco discuss ways to protect environment at power plants",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/appcb-and-ap-genco-discuss-ways-to-protect-environment-at-power-plants/article71848836.ece",
+   "source": "The Hindu",
+   "cat": "infra",
+   "date": "2026-12-23T13:00:58Z"
   },
   {
    "title": "Andhra Pradesh Forest Department rescues 257 animals in 10 months under HANUMAN project",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-forest-department-rescues-257-animals-in-10-months-under-hanuman-project/article71848131.ece",
    "source": "The Hindu",
-   "cat": "projects",
+   "cat": "infra",
    "date": "2026-12-23T08:32:24Z"
   },
   {
    "title": "Health Minister urges Centre to set up AYUSH units at wellness centres in Vijayawada, Guntur",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/health-minister-urges-centre-to-set-up-ayush-units-at-wellness-centres-in-vijayawada-guntur/article71845912.ece",
    "source": "The Hindu",
-   "cat": "government",
+   "cat": "health",
    "date": "2026-12-22T19:09:58Z"
   },
   {
@@ -369,14 +558,21 @@
    "title": "Education is key to eradicate poverty: Minister tells students",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/education-is-key-to-eradicate-poverty-minister-tells-students/article71845411.ece",
    "source": "The Hindu",
-   "cat": "government",
+   "cat": "health",
    "date": "2026-12-22T14:48:42Z"
+  },
+  {
+   "title": "DPS Vijayawada student wins silver at national badminton championship",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/dps-vijayawada-student-wins-silver-at-national-badminton-championship/article71845459.ece",
+   "source": "The Hindu",
+   "cat": "sports",
+   "date": "2026-12-22T14:38:57Z"
   },
   {
    "title": "Farmers’ organisations seek fair compensation for proposed Amaravati ORR land acquisition",
    "url": "https://www.thehindu.com/news/national/andhra-pradesh/farmers-organisations-seek-fair-compensation-for-proposed-amaravati-orr-land-acquisition/article71845370.ece",
    "source": "The Hindu",
-   "cat": "projects",
+   "cat": "agri",
    "date": "2026-12-22T14:31:19Z"
   }
  ]
