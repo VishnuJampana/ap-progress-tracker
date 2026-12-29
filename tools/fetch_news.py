@@ -8,12 +8,20 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / "data" / "news.json"
-KEEP_DAYS, KEEP_ITEMS = 45, 250
-HINDU = "https://www.thehindu.com/news/"
+KEEP_DAYS, KEEP_ITEMS = 90, 600
+HINDU = "https://www.thehindu.com/"
+HANS = "https://www.thehansindia.com/"
+# (outlet, url, already about Andhra Pradesh). Other feeds are kept only if a headline names the state.
 FEEDS = [
-    ("The Hindu", HINDU + "national/andhra-pradesh/feeder/default.rss"),
-    ("The Hindu", HINDU + "cities/Vijayawada/feeder/default.rss"),
-    ("The Hindu", HINDU + "cities/Visakhapatnam/feeder/default.rss"),
+    ("The Hindu", HINDU + "news/national/andhra-pradesh/feeder/default.rss", True),
+    ("The Hindu", HINDU + "news/cities/Vijayawada/feeder/default.rss", True),
+    ("The Hindu", HINDU + "news/cities/Visakhapatnam/feeder/default.rss", True),
+    ("The Hindu", HINDU + "sport/feeder/default.rss", False),
+    ("The Hindu", HINDU + "business/feeder/default.rss", False),
+    ("The Hindu", HINDU + "sci-tech/science/feeder/default.rss", False),
+    ("The Hans India", HANS + "andhra-pradesh/feed", False),
+    ("The Hans India", HANS + "sports/feed", False),
+    ("The Indian Express", "https://indianexpress.com/section/india/andhra-pradesh/feed/", False),
 ]
 GDELT = "https://api.gdeltproject.org/api/v2/doc/doc?" + urllib.parse.urlencode({
     "query": '"Andhra Pradesh" (government OR Naidu OR Lokesh OR policy OR investment OR tourism) sourcelang:english',
@@ -26,13 +34,19 @@ OUTLETS = {"newindianexpress.com": "The New Indian Express", "deccanchronicle.co
 
 # first match wins
 CATS = [
-    ("tourism", r"touris|temple|heritage|beach|resort|festival|araku|tirumala|srisailam|gandikota"),
-    ("investment", r"invest|industr|\bmou\b|company|manufactur|semiconductor|data cent|start-?up|export|msme|summit|\bplant\b|jobs"),
-    ("projects", r"project|port\b|airport|highway|\brail|metro|polavaram|amaravati|irrigation|bridge|corridor|housing|road"),
-    ("government", r"government|govt|cabinet|chief minister|\bcm\b|naidu|lokesh|pawan|minister|assembly|policy|scheme|g\.?o\.|bill\b|act\b|rules|collector|budget|welfare|pension|school|health|farmer"),
+    ("space", r"\bisro\b|sriharikota|satellite|rocket|cubesat|\bpslv|\bgslv|aerospace|defence|\bdrdo\b|missile|\bdrones?\b|space (sector|city|tech|policy|park)"),
+    ("sports", r"\bsports?|cricket|badminton|kabaddi|athlet|championship|tournament|olympi|\bmedals?\b|\bchess\b|hockey|football|volleyball|stadium|wrestl|weightlift|boxing"),
+    ("tech", r"\bai\b|artificial intelligence|quantum|\bit (sector|park|companies|company|hub|minister|firms?)\b|software|data cent|digital|cyber|semiconductor|electronics|start-?up|\bgcc\b|tech park"),
+    ("agri", r"farm|agri|\bcrops?\b|horticult|paddy|mango|tobacco|\baqua|\bfish|shrimp|dairy|livestock|rythu"),
+    ("health", r"health|hospital|medical|doctor|disease|ayush|aiims|school|student|educat|universit|college|\bneet\b|teacher|\bexams?\b"),
+    ("tourism", r"touris|temple|heritage|beach|resort|festival|araku|tirumala|srisailam|gandikota|museum|cultur"),
+    ("industry", r"industr|manufactur|steel|chemical|pharma|factory|\bplant\b|refinery|cement|textile|msme|automobile|\bev\b|battery"),
+    ("infra", r"project|\bport\b|airport|highway|\brail|metro\b|polavaram|amaravati|irrigation|bridge|corridor|housing|\broads?\b|\bpower\b|energy|solar|electricity|\bdam\b|reservoir|apsrtc"),
+    ("business", r"invest|\bmou\b|company|business|export|\btrade\b|summit|\bjobs?\b|econom|\bgst\b|\bbank|revenue|market"),
+    ("government", r"government|govt|cabinet|chief minister|\bcm\b|naidu|lokesh|pawan|minister|assembly|policy|scheme|g\.?o\.|bill\b|act\b|rules|collector|budget|welfare|pension"),
 ]
 CRIME = r"murder|\bkill|arrest|suicide|rape|assault|theft|stabb|\bdies\b|\bdead\b|death|accident|drown|missing|abus|smuggl|ganja|booked|\braid|crime|fatalit|police|\bcid\b|\bfir\b|books? case|accused|custody|delivers baby"
-PLACES = r"andhra|\bap\b|naidu|lokesh|amaravati|vijayawada|visakhapatnam|vizag|tirupati|polavaram|guntur|kurnool|nellore|kakinada|rajahmundry|kadapa|anantapur"
+PLACES = r"andhra|a\.p\.|\bap\b|naidu|lokesh|amaravati|vijayawada|visakhapatnam|vizag|tirupati|polavaram|guntur|kurnool|nellore|kakinada|rajahmundry|kadapa|anantapur"
 
 def clean(t):
     return re.sub(r"\s+", " ", html.unescape(t or "")).strip()
@@ -100,7 +114,8 @@ def merge(found, old, now):
 def main():
     now = datetime.now(timezone.utc)
     found, ok = [], 0
-    jobs = [(u, lambda raw, s=s: parse_rss(s, raw)) for s, u in FEEDS] + [(GDELT, parse_gdelt)]
+    jobs = [(u, lambda raw, s=s, ap=ap: [r for r in parse_rss(s, raw) if ap or re.search(PLACES, r[1].lower())])
+            for s, u, ap in FEEDS] + [(GDELT, parse_gdelt)]
     for url, parse in jobs:
         try:
             got = parse(get(url))
