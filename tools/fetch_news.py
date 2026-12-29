@@ -31,7 +31,7 @@ CATS = [
     ("projects", r"project|port\b|airport|highway|\brail|metro|polavaram|amaravati|irrigation|bridge|corridor|housing|road"),
     ("government", r"government|govt|cabinet|chief minister|\bcm\b|naidu|lokesh|pawan|minister|assembly|policy|scheme|g\.?o\.|bill\b|act\b|rules|collector|budget|welfare|pension|school|health|farmer"),
 ]
-CRIME = r"murder|\bkill|arrest|suicide|rape|assault|theft|stabb|\bdies\b|\bdead\b|death|accident|drown|missing|abus|smuggl|ganja|booked|raid"
+CRIME = r"murder|\bkill|arrest|suicide|rape|assault|theft|stabb|\bdies\b|\bdead\b|death|accident|drown|missing|abus|smuggl|ganja|booked|\braid|crime|fatalit|police|\bcid\b|\bfir\b|books? case|accused|custody|delivers baby"
 PLACES = r"andhra|\bap\b|naidu|lokesh|amaravati|vijayawada|visakhapatnam|vizag|tirupati|polavaram|guntur|kurnool|nellore|kakinada|rajahmundry|kadapa|anantapur"
 
 def clean(t):
@@ -77,7 +77,11 @@ def parse_gdelt(raw):
     return out
 
 def merge(found, old, now):
-    items = list(old)
+    items = []
+    for it in old:  # re-check saved headlines so a tighter filter also cleans old ones
+        cat = category(it["title"])
+        if cat:
+            items.append({**it, "cat": cat})
     for source, title, url, when in found:
         cat = category(title)
         if cat and title and url.startswith(("https://", "http://")):
