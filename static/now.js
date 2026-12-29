@@ -25,7 +25,7 @@ const PHOTOS={
  "Tirumala":["Tirumala Venkateswara temple entrance 09062015.JPG","Nikhilb239","CC BY-SA 4.0"],
  "Srisailam":["Entrance of Srisailam temple.jpg","రవిచంద్ర","CC BY-SA 4.0"],
  "Lepakshi":["Basavannah statue at Lepakshi.JPG","Poornakedar","CC BY-SA 3.0"],
- "Amaravati":["006 The Site from Below.jpg","Anandajoti","CC BY-SA 4.0"],
+ "Amaravati":["Complete view of Mahachaitya.jpg","IM3847","CC BY-SA 4.0"],
  "Araku Valley":["Araku Agricultural fields.jpg","Kalyanmurthy_Hyd","CC BY-SA 4.0"],
  "Borra Caves":["Borra Cave.jpg","Wikimedia Commons contributor","Public domain"],
  "Belum Caves":["The Main Caves, Belum, Andhra Pradesh.jpg","Naga Praveena Sharma P","CC BY-SA 3.0"],
