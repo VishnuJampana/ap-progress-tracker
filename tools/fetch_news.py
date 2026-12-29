@@ -21,7 +21,6 @@ FEEDS = [
     ("The Hindu", HINDU + "sci-tech/science/feeder/default.rss", False),
     ("The Hans India", HANS + "andhra-pradesh/feed", False),
     ("The Hans India", HANS + "sports/feed", False),
-    ("The Indian Express", "https://indianexpress.com/section/india/andhra-pradesh/feed/", False),
 ]
 GDELT = "https://api.gdeltproject.org/api/v2/doc/doc?" + urllib.parse.urlencode({
     "query": '"Andhra Pradesh" (government OR Naidu OR Lokesh OR policy OR investment OR tourism) sourcelang:english',
