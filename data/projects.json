@@ -2281,24 +2281,55 @@
       "lon": 79.5,
       "stage": "building",
       "investment": {
-        "en": "₹65,000 crore (500 plants)",
-        "te": "₹65,000 కోట్లు (500 ప్లాంట్లు)"
+        "en": "₹1 lakh crore announced (Oct 2026); earlier ₹65,000 crore for 500 plants",
+        "te": "₹1 లక్ష కోట్లు ప్రకటన (అక్టోబర్ 2026); అంతకుముందు 500 ప్లాంట్లకు ₹65,000 కోట్లు"
       },
-      "jobs": null,
+      "jobs": {
+        "en": "Over 3 lakh expected",
+        "te": "3 లక్షలకు పైగా అంచనా"
+      },
       "summary": {
         "en": "Compressed biogas programme; first pilot launched at Kanigiri in April 2025.",
         "te": "కంప్రెస్డ్ బయోగ్యాస్ కార్యక్రమం; 2025 ఏప్రిల్‌లో కనిగిరిలో తొలి ప్లాంట్."
       },
-      "timeline": [],
-      "note": null,
+      "timeline": [
+        {
+          "date": "2025-04-02",
+          "text": {
+            "en": "Foundation stone for the first plant at Kanigiri (₹139 crore).",
+            "te": "కనిగిరిలో తొలి ప్లాంట్‌కు శంకుస్థాపన (₹139 కోట్లు)."
+          }
+        },
+        {
+          "date": "2026-10-02",
+          "text": {
+            "en": "Anant Ambani said Reliance will invest ₹1 lakh crore in biogas plants. No timeline was given.",
+            "te": "బయోగ్యాస్ ప్లాంట్లలో ₹1 లక్ష కోట్లు పెడతామని అనంత్ అంబానీ ప్రకటించారు. కాలపరిమితి చెప్పలేదు."
+          }
+        }
+      ],
+      "note": {
+        "en": "These are the company's plans and estimates. How many plants are running has not been checked.",
+        "te": "ఇవి సంస్థ ప్రణాళికలు, అంచనాలు. ఎన్ని ప్లాంట్లు పనిచేస్తున్నాయో నిర్ధారించలేదు."
+      },
       "sources": [
+        {
+          "title": "Reliance press release: first CBG plant",
+          "url": "https://www.ril.com/sites/default/files/2025-04/02042025_MR_Reliance_breaks_ground_on_first_of_500_CBG_plants_in_Andhra_Pradesh.pdf",
+          "date": "2025-04"
+        },
+        {
+          "title": "Business Standard: ₹1 lakh crore biogas plan",
+          "url": "https://www.business-standard.com/companies/news/reliance-plans-1-trillion-investment-in-andhra-pradesh-says-anant-ambani-126100200642_1.html",
+          "date": "2026-10"
+        },
         {
           "title": "The South First: where big investments stand",
           "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradeshs-investments-is-it-all-hat-and-no-cattle/",
           "date": "2025-10"
         }
       ],
-      "lastChecked": "2026-12-26"
+      "lastChecked": "2026-12-30"
     },
     {
       "id": "zentari",
@@ -2707,6 +2738,131 @@
         }
       ],
       "lastChecked": "2026-12-26"
+    },
+    {
+      "id": "indian-school-agriculture",
+      "name": {
+        "en": "Indian School of Agriculture",
+        "te": "ఇండియన్ స్కూల్ ఆఫ్ అగ్రికల్చర్"
+      },
+      "company": "Govt of Andhra Pradesh and Reliance Industries",
+      "sector": {
+        "en": "Agriculture",
+        "te": "వ్యవసాయం"
+      },
+      "district": {
+        "en": "Annamayya",
+        "te": "అన్నమయ్య"
+      },
+      "lat": 13.55,
+      "lon": 78.5,
+      "stage": "grounded",
+      "investment": {
+        "en": "No figure announced for the school",
+        "te": "స్కూల్‌కు ఇంకా మొత్తం ప్రకటించలేదు"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "A farm school at Madanapalle on the lines of the Indian School of Business, to teach AI, drones and precision farming. Reliance will help set it up and run it.",
+        "te": "ఇండియన్ స్కూల్ ఆఫ్ బిజినెస్ తరహాలో మదనపల్లెలో వ్యవసాయ విద్యాసంస్థ. AI, డ్రోన్లు, ప్రెసిషన్ ఫార్మింగ్ నేర్పుతారు. ఏర్పాటు, నిర్వహణలో రిలయన్స్ సహకరిస్తుంది."
+      },
+      "timeline": [
+        {
+          "date": "2026-08",
+          "text": {
+            "en": "Government action plan for a 100-acre campus with Reliance.",
+            "te": "రిలయన్స్‌తో కలిసి 100 ఎకరాల క్యాంపస్‌కు ప్రభుత్వ కార్యాచరణ ప్రణాళిక."
+          }
+        },
+        {
+          "date": "2026-10-02",
+          "text": {
+            "en": "Foundation stone laid and agreement with Reliance announced.",
+            "te": "శంకుస్థాపన, రిలయన్స్‌తో ఒప్పందం ప్రకటన."
+          }
+        }
+      ],
+      "note": {
+        "en": "Not open yet. No opening date, admission plan or school budget has been found. The ₹1 lakh crore that Reliance announced the same day is for biogas plants, not this school.",
+        "te": "ఇంకా ప్రారంభం కాలేదు. ప్రారంభ తేదీ, అడ్మిషన్లు, స్కూల్ బడ్జెట్ వివరాలు దొరకలేదు. అదే రోజు రిలయన్స్ ప్రకటించిన ₹1 లక్ష కోట్లు బయోగ్యాస్ ప్లాంట్లకు, ఈ స్కూల్‌కు కాదు."
+      },
+      "sources": [
+        {
+          "title": "Akashvani (government broadcaster): foundation stone at Madanapalle",
+          "url": "https://newsonair.gov.in/global-horticulture-hub-to-strengthen-horticulture-sector-create-opportunities-for-rayalaseema-farmers-fm-nirmala-sitharaman/",
+          "date": "2026-10"
+        },
+        {
+          "title": "Reliance speech at the event (full text)",
+          "url": "https://www.fintechbiznews.com/fintech-technology/reliance-to-invest-rs-1-trillion-in-cbg-plants-hi-tech-isa-in-andhra-pradesh",
+          "date": "2026-10"
+        },
+        {
+          "title": "Deccan Chronicle: agreement signed for the school",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/treat-me-as-andhra-son-anant-ambani-to-naidu-at-madanapalle-global-horticulture-hub-and-indian-school-of-agriculture-event-1992486",
+          "date": "2026-10"
+        },
+        {
+          "title": "ETV Bharat: 100-acre action plan",
+          "url": "https://www.etvbharat.com/en/state/andhra-pradesh-govt-prepares-action-plan-to-set-up-indian-school-of-agriculture-with-reliance-collaboration-enn26081203496",
+          "date": "2026-08"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "id": "rayalaseema-horticulture-hub",
+      "name": {
+        "en": "Rayalaseema Global Horticulture Hub",
+        "te": "రాయలసీమ గ్లోబల్ హార్టికల్చర్ హబ్"
+      },
+      "company": "Govt of Andhra Pradesh, with Central support",
+      "sector": {
+        "en": "Agriculture",
+        "te": "వ్యవసాయం"
+      },
+      "district": {
+        "en": "Annamayya",
+        "te": "అన్నమయ్య"
+      },
+      "lat": 13.6,
+      "lon": 78.55,
+      "stage": "grounded",
+      "investment": {
+        "en": "₹1 lakh crore announced (public and private together)",
+        "te": "₹1 లక్ష కోట్లు ప్రకటన (ప్రభుత్వ, ప్రైవేటు కలిపి)"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "Irrigation, processing and export support for fruit and vegetable farming across 10 districts, in three phases. Launched at Madanapalle.",
+        "te": "10 జిల్లాల్లో పండ్లు, కూరగాయల సాగుకు సాగునీరు, ప్రాసెసింగ్, ఎగుమతి సహాయం; మూడు దశల్లో. మదనపల్లెలో ప్రారంభం."
+      },
+      "timeline": [
+        {
+          "date": "2026-10-02",
+          "text": {
+            "en": "Foundation stone laid by the Union Finance Minister and the Chief Minister.",
+            "te": "కేంద్ర ఆర్థిక మంత్రి, ముఖ్యమంత్రి శంకుస్థాపన."
+          }
+        }
+      ],
+      "note": {
+        "en": "The total is a programme target. Not all of it is money already committed.",
+        "te": "ఇది కార్యక్రమ లక్ష్య మొత్తం. అంతా ఇప్పటికే కేటాయించిన డబ్బు కాదు."
+      },
+      "sources": [
+        {
+          "title": "Akashvani (government broadcaster): foundation stone at Madanapalle",
+          "url": "https://newsonair.gov.in/global-horticulture-hub-to-strengthen-horticulture-sector-create-opportunities-for-rayalaseema-farmers-fm-nirmala-sitharaman/",
+          "date": "2026-10"
+        },
+        {
+          "title": "The Hans India: ₹1 lakh crore hub",
+          "url": "https://www.thehansindia.com/andhra-pradesh/union-minister-nirmala-sitharaman-lays-stone-for-rayalaseema-horticulture-hub-1128065",
+          "date": "2026-10"
+        }
+      ],
+      "lastChecked": "2026-12-30"
     }
   ]
 }
