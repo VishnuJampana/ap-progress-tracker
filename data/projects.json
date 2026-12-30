@@ -2863,6 +2863,60 @@
         }
       ],
       "lastChecked": "2026-12-30"
+    },
+    {
+      "id": "skyroot-xpanse",
+      "name": {
+        "en": "Skyroot Rocket Campus",
+        "te": "స్కైరూట్ రాకెట్ క్యాంపస్"
+      },
+      "company": "Skyroot Aerospace",
+      "sector": {
+        "en": "Defence and space",
+        "te": "రక్షణ, అంతరిక్షం"
+      },
+      "district": {
+        "en": "Tirupati",
+        "te": "తిరుపతి"
+      },
+      "lat": 13.65,
+      "lon": 79.55,
+      "stage": "grounded",
+      "investment": {
+        "en": "₹400 crore",
+        "te": "₹400 కోట్లు"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "Skyroot Xpanse, a 295-acre campus at Space City, Tirupati, to build and test Vikram rockets.",
+        "te": "తిరుపతి స్పేస్ సిటీలో 295 ఎకరాల స్కైరూట్ ఎక్స్‌పాన్స్ క్యాంపస్: విక్రమ్ రాకెట్ల తయారీ, పరీక్ష."
+      },
+      "timeline": [
+        {
+          "date": "2026-12-25",
+          "text": {
+            "en": "Ground broken in the presence of the Chief Minister.",
+            "te": "ముఖ్యమంత్రి సమక్షంలో భూమిపూజ."
+          }
+        }
+      ],
+      "note": {
+        "en": "Construction has only just started. The map pin is approximate.",
+        "te": "నిర్మాణం ఇప్పుడే మొదలైంది. మ్యాప్‌లో స్థానం సుమారుగా చూపాం."
+      },
+      "sources": [
+        {
+          "title": "Business Today: ₹400 crore campus",
+          "url": "https://www.businesstoday.in/india/story/indias-space-race-gets-a-boost-skyroot-to-invest-rs400-crore-in-295-acre-andhra-pradesh-campus-575694-2026-12-25",
+          "date": "2026-12"
+        },
+        {
+          "title": "The Hans India: Skyroot Tirupati campus",
+          "url": "https://www.thehansindia.com/business/skyroot-aerospace-to-invest-rs-400-crore-in-rocket-manufacturing-campus-in-tirupati-1155741",
+          "date": "2026-12"
+        }
+      ],
+      "lastChecked": "2026-12-30"
     }
   ]
 }
