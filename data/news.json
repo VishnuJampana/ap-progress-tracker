@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-31T06:37:37Z",
+ "updated": "2026-12-31T19:56:28Z",
  "items": [
+  {
+   "title": "Guntur: Mini indoor cricket stadium inaugurated",
+   "url": "https://www.thehansindia.com/news/cities/guntur/guntur-mini-indoor-cricket-stadium-inaugurated-1158052",
+   "source": "The Hans India",
+   "cat": "sports",
+   "date": "2026-12-31T19:55:27Z"
+  },
+  {
+   "title": "AP nods Rs 1.03 Lakh-cr AirTrunk data centre projects",
+   "url": "https://www.thehansindia.com/news/cities/amaravati/ap-nods-rs-103-lakh-cr-airtrunk-data-centre-projects-1158049",
+   "source": "The Hans India",
+   "cat": "tech",
+   "date": "2026-12-31T19:38:06Z"
+  },
+  {
+   "title": "CM Naidu extends New Year greetings",
+   "url": "https://www.thehansindia.com/news/cities/amaravati/cm-naidu-extends-new-year-greetings-1158048",
+   "source": "The Hans India",
+   "cat": "government",
+   "date": "2026-12-31T19:33:15Z"
+  },
+  {
+   "title": "‘AGENTIX 2K26’ summit concludes at VIIT-Duvvada",
+   "url": "https://www.thehindu.com/news/cities/Visakhapatnam/agentix-2k26-summit-concludes-at-viit-duvvada/article71873652.ece",
+   "source": "The Hindu",
+   "cat": "business",
+   "date": "2026-12-31T18:35:49Z"
+  },
+  {
+   "title": "Nellore Collector prefers books over bouquets for New Year",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/nellore-collector-prefers-books-over-bouquets-for-new-year/article71876885.ece",
+   "source": "The Hindu",
+   "cat": "government",
+   "date": "2026-12-31T18:20:29Z"
+  },
+  {
+   "title": "Reliance Industries donates ₹3 crore to TTD’s Sri Venkateswara Annaprasadam Trust",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/reliance-industries-donates-3-crore-to-ttds-sri-venkateswara-annaprasadam-trust/article71877210.ece",
+   "source": "The Hindu",
+   "cat": "industry",
+   "date": "2026-12-31T16:24:48Z"
+  },
+  {
+   "title": "Students advised to strike balance between academics, recreational activities",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/students-advised-to-strike-balance-between-academics-recreational-activities/article71876913.ece",
+   "source": "The Hindu",
+   "cat": "health",
+   "date": "2026-12-31T16:04:17Z"
+  },
+  {
+   "title": "NALCO proposes new aluminium plant in Vizianagaram district, seeks 2,000-acre land from government",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/nalco-proposes-new-aluminium-plant-in-vizianagaram-district-seeks-2000-acre-land-from-government/article71875207.ece",
+   "source": "The Hindu",
+   "cat": "industry",
+   "date": "2026-12-31T15:39:23Z"
+  },
+  {
+   "title": "Six district hospitals in A.P. to get MRI, digital mammography equipment worth ₹52 crore",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/six-district-hospitals-in-ap-to-get-mri-digital-mammography-equipment-worth-52-crore/article71877019.ece",
+   "source": "The Hindu",
+   "cat": "tech",
+   "date": "2026-12-31T15:36:48Z"
+  },
+  {
+   "title": "Visakha Valley School celebrates Annual Day with cultural grandeur",
+   "url": "https://www.thehindu.com/news/cities/Visakhapatnam/visakha-valley-school-celebrates-annual-day-with-cultural-grandeur/article71873639.ece",
+   "source": "The Hindu",
+   "cat": "health",
+   "date": "2026-12-31T15:03:42Z"
+  },
+  {
+   "title": "Andhra Pradesh approves two hyperscale data centre campuses in Anakapalli district",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-approves-two-hyperscale-data-centre-campuses-in-anakapalli-district/article71876930.ece",
+   "source": "The Hindu",
+   "cat": "tech",
+   "date": "2026-12-31T14:42:13Z"
+  },
+  {
+   "title": "Ginning industries’ stir will not hit cotton procurement, says Agriculture Minister Atchannaidu",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/ginning-industries-stir-will-not-hit-cotton-procurement-says-agriculture-minister-atchannaidu/article71877050.ece",
+   "source": "The Hindu",
+   "cat": "agri",
+   "date": "2026-12-31T14:30:51Z"
+  },
+  {
+   "title": "JNTUA V-C conferred with National Technological University Promotion Award",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/jntua-v-c-conferred-with-national-technological-university-promotion-award/article71876436.ece",
+   "source": "The Hindu",
+   "cat": "health",
+   "date": "2026-12-31T14:28:05Z"
+  },
+  {
+   "title": "Visakhapatnam doctors remove popcorn stuck in infant’s windpipe",
+   "url": "https://www.thehindu.com/news/cities/Visakhapatnam/visakhapatnam-doctors-remove-popcorn-stuck-in-infants-windpipe/article71876557.ece",
+   "source": "The Hindu",
+   "cat": "health",
+   "date": "2026-12-31T14:17:56Z"
+  },
+  {
+   "title": "ITE&C Dept.’s initiatives in 2026 laid foundation for integrated, proactive and data-driven governance, says IT Minister Lokesh",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/iteampc-depts-initiatives-in-2026-laid-foundation-for-integrated-proactive-and-data-driven-governance-says-it-minister-lokesh/article71876588.ece",
+   "source": "The Hindu",
+   "cat": "tech",
+   "date": "2026-12-31T13:34:03Z"
+  },
+  {
+   "title": "Chief Minister Chandrababu Naidu conveys New Year wishes to people, says it’s time to realise greater goals",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/chief-minister-chandrababu-naidu-conveys-new-year-wishes-to-people-says-its-time-to-realise-greater-goals/article71876513.ece",
+   "source": "The Hindu",
+   "cat": "government",
+   "date": "2026-12-31T13:15:48Z"
+  },
+  {
+   "title": "Karnataka bioenergy board proposes co-ordinated development with Andhra Pradesh",
+   "url": "https://www.thehindu.com/news/cities/Mangalore/karnataka-bioenergy-board-proposes-co-ordinated-development-with-andhra-pradesh/article71875520.ece",
+   "source": "The Hindu",
+   "cat": "infra",
+   "date": "2026-12-31T06:58:43Z"
+  },
   {
    "title": "Andhra pensions distribution begins a day early amid New year",
    "url": "https://www.thehansindia.com/andhra-pradesh/andhra-pensions-distribution-begins-a-day-early-amid-new-year-1157883",
