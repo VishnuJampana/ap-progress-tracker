@@ -1634,7 +1634,7 @@
         "en": "AirTrunk Data Centre Campuses",
         "te": "ఎయిర్‌ట్రంక్ డేటా సెంటర్లు"
       },
-      "company": "AirTrunk India, JCK Infra",
+      "company": "AirTrunk India, JCK Infra (project companies: Aerogrid Data Network, Aerogrid Data Dynamics)",
       "sector": {
         "en": "IT and data",
         "te": "ఐటీ, డేటా"
@@ -1645,17 +1645,52 @@
       },
       "lat": 17.62,
       "lon": 83.05,
-      "stage": "announced",
-      "investment": null,
-      "jobs": null,
-      "summary": {
-        "en": "Agreement for data centre campuses of 1,400 MW.",
-        "te": "1,400 మెగావాట్ల డేటా సెంటర్లకు ఒప్పందం."
+      "stage": "approved",
+      "investment": {
+        "en": "₹1,03,018 crore (proposed)",
+        "te": "₹1,03,018 కోట్లు (ప్రతిపాదిత)"
       },
-      "timeline": [],
+      "jobs": {
+        "en": "3,120 direct",
+        "te": "3,120 ప్రత్యక్ష"
+      },
+      "summary": {
+        "en": "Two data centre campuses of 1,800 MW in total at Rambilli and Tootipala on 550 acres. The state government issued approval orders on 31 December 2026.",
+        "te": "రాంబిల్లి, తూటిపాలలో 550 ఎకరాల్లో మొత్తం 1,800 మెగావాట్ల రెండు డేటా సెంటర్ క్యాంపస్‌లు. 2026 డిసెంబర్ 31న రాష్ట్ర ప్రభుత్వం ఆమోద ఉత్తర్వులు జారీ చేసింది."
+      },
+      "timeline": [
+        {
+          "date": "2026-11",
+          "text": {
+            "en": "Agreement signed with the state government",
+            "te": "రాష్ట్ర ప్రభుత్వంతో ఒప్పందం"
+          }
+        },
+        {
+          "date": "2026-12-18",
+          "text": {
+            "en": "State Investment Promotion Board approval",
+            "te": "రాష్ట్ర పెట్టుబడుల ప్రోత్సాహక బోర్డు ఆమోదం"
+          }
+        },
+        {
+          "date": "2026-12-24",
+          "text": {
+            "en": "State Cabinet approval",
+            "te": "రాష్ట్ర మంత్రివర్గ ఆమోదం"
+          }
+        },
+        {
+          "date": "2026-12-31",
+          "text": {
+            "en": "Government orders issued with land and incentives",
+            "te": "భూమి, ప్రోత్సాహకాలతో ప్రభుత్వ ఉత్తర్వులు జారీ"
+          }
+        }
+      ],
       "note": {
-        "en": "This is a stated plan or agreement, not construction. Many agreements change or do not go ahead.",
-        "te": "ఇది ప్రణాళిక లేదా ఒప్పందం మాత్రమే; నిర్మాణం కాదు. చాలా ఒప్పందాలు మారవచ్చు లేదా అమలు కాకపోవచ్చు."
+        "en": "Approval does not mean construction has started. No start date has been announced. This entry now includes the earlier separate 'AeroGrid Data Network' entry, which was the same project.",
+        "te": "ఆమోదం అంటే నిర్మాణం మొదలైనట్లు కాదు. ప్రారంభ తేదీ ప్రకటించలేదు. ఇంతకుముందు విడిగా ఉన్న ‘ఏరోగ్రిడ్ డేటా నెట్‌వర్క్’ నమోదు ఇదే ప్రాజెక్టు కాబట్టి ఇందులో కలిపాం."
       },
       "sources": [
         {
@@ -1667,9 +1702,29 @@
           "title": "DC Market Insights: India data centres",
           "url": "https://www.dcmarketinsights.com/data/data-centers/india",
           "date": "2026-12"
+        },
+        {
+          "title": "Deccan Chronicle: SIPB clears 19 projects",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-sipb-clears-19-projects-worth-120826-crore-2015304",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "The Hans India: Cabinet approval",
+          "url": "https://www.thehansindia.com/news/cities/amaravati/cabinet-nod-for-rs-103l-cr-data-centre-investments-1155471",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "The Hans India: government orders",
+          "url": "https://www.thehansindia.com/news/cities/amaravati/ap-nods-rs-103-lakh-cr-airtrunk-data-centre-projects-1158049",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "Deccan Mirror: government order",
+          "url": "https://www.deccanmirror.com/anakapalli-to-get-%E2%82%B91-03-lakh-crore-data-centre-campuses/",
+          "date": "2026-12-31"
         }
       ],
-      "lastChecked": "2026-12-26"
+      "lastChecked": "2027-01-01"
     },
     {
       "id": "colt-rmz",
@@ -1830,50 +1885,6 @@
           "title": "Explore My City: Visakhapatnam IT companies",
           "url": "https://exploremycity.in/top-20-it-companies-powering-visakhapatnams-2026-tech-boom/",
           "date": "2026-09"
-        }
-      ],
-      "lastChecked": "2026-12-26"
-    },
-    {
-      "id": "aerogrid",
-      "name": {
-        "en": "AeroGrid Data Network",
-        "te": "ఏరోగ్రిడ్ డేటా నెట్‌వర్క్"
-      },
-      "company": "AeroGrid / Data Dynamics",
-      "sector": {
-        "en": "IT and data",
-        "te": "ఐటీ, డేటా"
-      },
-      "district": {
-        "en": "Anakapalli",
-        "te": "అనకాపల్లి"
-      },
-      "lat": 17.68,
-      "lon": 82.95,
-      "stage": "approved",
-      "investment": {
-        "en": "₹1,03,018 crore",
-        "te": "₹1,03,018 కోట్లు"
-      },
-      "jobs": {
-        "en": "3,120",
-        "te": "3,120"
-      },
-      "summary": {
-        "en": "Data infrastructure project, cleared on 18 December 2026.",
-        "te": "డేటా మౌలిక సదుపాయాల ప్రాజెక్టు; 2026 డిసెంబర్ 18న ఆమోదం."
-      },
-      "timeline": [],
-      "note": {
-        "en": "Approval does not mean construction has started.",
-        "te": "ఆమోదం అంటే నిర్మాణం మొదలైనట్లు కాదు."
-      },
-      "sources": [
-        {
-          "title": "Deccan Chronicle: SIPB clears 19 projects",
-          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-sipb-clears-19-projects-worth-120826-crore-2015304",
-          "date": "2026-12-18"
         }
       ],
       "lastChecked": "2026-12-26"
@@ -2917,6 +2928,72 @@
         }
       ],
       "lastChecked": "2026-12-30"
+    },
+    {
+      "id": "yokohama-vizag",
+      "name": {
+        "en": "Yokohama Car Tyre Line Expansion",
+        "te": "యొకోహామా కారు టైర్ల విస్తరణ"
+      },
+      "company": "ATC Tires AP (Yokohama Rubber)",
+      "sector": {
+        "en": "Manufacturing",
+        "te": "తయారీ"
+      },
+      "district": {
+        "en": "Anakapalli",
+        "te": "అనకాపల్లి"
+      },
+      "lat": 17.56,
+      "lon": 82.97,
+      "stage": "announced",
+      "investment": {
+        "en": "About ₹1,000 crore (planned)",
+        "te": "సుమారు ₹1,000 కోట్లు (ప్రణాళిక)"
+      },
+      "jobs": null,
+      "summary": {
+        "en": "A new passenger car tyre line at the Atchutapuram plant, taking its car tyre capacity from 1.7 million to 3.4 million a year. Production is planned from the third quarter of 2028.",
+        "te": "అచ్యుతాపురం ప్లాంట్‌లో కొత్త ప్యాసింజర్ కారు టైర్ల ఉత్పత్తి లైన్; ఏటా సామర్థ్యం 17 లక్షల నుంచి 34 లక్షలకు. 2028 మూడో త్రైమాసికం నుంచి ఉత్పత్తి ప్రణాళిక."
+      },
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "text": {
+            "en": "Company announced the expansion",
+            "te": "కంపెనీ విస్తరణను ప్రకటించింది"
+          }
+        },
+        {
+          "date": "2028",
+          "text": {
+            "en": "Production planned from July–September",
+            "te": "జూలై–సెప్టెంబర్ నుంచి ఉత్పత్తి లక్ష్యం"
+          }
+        }
+      ],
+      "note": {
+        "en": "This is a company plan; construction of the new line has not been confirmed. The map point is approximate (Atchutapuram).",
+        "te": "ఇది కంపెనీ ప్రణాళిక; కొత్త లైన్ నిర్మాణం ధృవీకరించలేదు. మ్యాప్‌లో స్థానం సుమారు (అచ్యుతాపురం)."
+      },
+      "sources": [
+        {
+          "title": "Yokohama Rubber press release (Japanese)",
+          "url": "https://www.y-yokohama.com/release/?id=4931&lang=ja",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Deccan Chronicle: Vizag tyre facility expansion",
+          "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/yokohama-to-invest-rs-1000-crore-in-pv-tyre-factory-in-visakhapatnam-2018387",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Atchutapuram location (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Atchutapuram",
+          "date": "2027-01"
+        }
+      ],
+      "lastChecked": "2027-01-01"
     }
   ]
 }
